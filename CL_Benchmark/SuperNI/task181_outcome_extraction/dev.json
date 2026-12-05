@@ -1,0 +1,540 @@
+{
+  "Contributors": [
+    "Pegah Alipoormolabashi"
+  ],
+  "Source": [
+    "pico"
+  ],
+  "URL": [
+    "https://github.com/Markus-Zlabinger/pico-annotation"
+  ],
+  "Categories": [
+    "Information Extraction"
+  ],
+  "Reasoning": [],
+  "Definition": [
+    "In medical studies, treatments are tested within a group of study participants. To determine if a new treatment works, various outcomes are measured in the people who take part in the study. You will be given a sentence of a study report in which your task is to list the phrases that give information about the outcomes of the study. You should list the phrases in the same order that they appear in the text, separated by commas. If no information about the outcome is mentioned, just answer with: \"not found\".\n Outcomes contain: outcomes measured in patients: like blood sugar,\n outcomes regarding the intervention: like effectiveness, costs\n the score on a medical test or questionnaire,\n positive or negative events in the patient groups: like quitting smoking, or adverse reactions.\n Do not mention numbers or results, interpretations of outcomes, outcome mentions without relevant information."
+  ],
+  "Input_language": [
+    "English"
+  ],
+  "Output_language": [
+    "English"
+  ],
+  "Instruction_language": [
+    "English"
+  ],
+  "Domains": [
+    "Medicine"
+  ],
+  "Positive Examples": [
+    {
+      "input": " Effects of 12 weeks' treatment with a proton pump inhibitor on insulin secretion, glucose metabolism and markers of cardiovascular risk in patients with type 2 diabetes ",
+      "output": "insulin secretion, glucose metabolism and markers of cardiovascular risk",
+      "explanation": "The study is measuring effects of a treatment on several outcomes, which are: insulin secretion, glucose metabolism and markers of cardiovascular risk."
+    },
+    {
+      "input": "There were no serious adverse device effects.",
+      "output": "no serious adverse device effects",
+      "explanation": "Any mention of not-seen effects counts as an outcome."
+    },
+    {
+      "input": " The primary outcome measures were the score on the Irritability subscale of the Aberrant Behavior Checklist and the rating on the Clinical Global Impressions - Improvement (CGI-I) scale at eight weeks. ",
+      "output": "score on the Irritability subscale of the Aberrant Behavior Checklist and the rating on the Clinical Global Impressions - Improvement (CGI-I) scale",
+      "explanation": "All the measured scores are correctly listed in this answer."
+    }
+  ],
+  "Negative Examples": [
+    {
+      "input": "Secondary end points included change in upper-limb measures (including the Fugl-Meyer Assessment-Upper Extremity).",
+      "output": "change in upper-limb measures, Fugl-Meyer Assessment-Upper Extremity",
+      "explanation": "The upper-limb measures are correctly mentioned, but the words \"change in\" should not be included, as they're measured results."
+    },
+    {
+      "input": "More early-stage cancer (stages I and II, 54 vs. 10) were found in the screening group than in the control group.",
+      "output": "early-stage cancer, stages I and II, 54 vs. 10",
+      "explanation": "The information about number of cases in each stage is an example of numbers and measurements that shouldn't be included in the output."
+    }
+  ],
+  "Instances": [
+    {
+      "id": "task181-e530a2a684214987b2f9d3837c774a5d",
+      "input": "However , there was no difference in the improvements made by children in the intervention and control conditions on facial expression and body-posture recognition measures .",
+      "output": [
+        "facial expression, body-posture recognition"
+      ]
+    },
+    {
+      "id": "task181-b72be605a219400caebdc25a7d3de340",
+      "input": "RESPECT-PTSD : re-engineering systems for the primary care treatment of PTSD , a randomized controlled trial .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-057f02af5361417d94e63799e7db9434",
+      "input": "In conclusion , in 60-year-old subjects antioxidant supplementation had no effect on the exercise-induced increase in oxidative stress as measured by free radical products of antipyrine .",
+      "output": [
+        "exercise-induced increase in oxidative stress, free radical products of antipyrine"
+      ]
+    },
+    {
+      "id": "task181-fe627a7bdb2141ea88fa5f844ff53d25",
+      "input": "A total of 57 consecutive patients with primary ureteropelvic junction obstruction were randomized to undergo 7/14Fr internal endopyelotomy stent placement for 2 ( group 1 ) and 4 ( group 2 ) weeks .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-79ef123de66c4aacb746a1015ae5ada5",
+      "input": "Anti-emetic efficacy of prophylactic granisetron compared with perphenazine for the prevention of post-operative vomiting in children .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-5ce076356e264ddabd1644dee32ed801",
+      "input": "Additionally , because prolonged breath holding is not required , measurements can readily be made in dyspnoeic patients .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-0724fb7661794b03b76c6650cf3058a9",
+      "input": "Lactate levels were not significantly differed between control , 3,000 , and 700 mg l⁻¹ groups .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-ae7fba01c8b547e3a0a0ce0eadef35bb",
+      "input": "Depressive symptoms and biochemically verified abstinence were assessed 1 week prior to and 2 , 8 , 16 , and 26 weeks after quit date .",
+      "output": [
+        "biochemically verified abstinence"
+      ]
+    },
+    {
+      "id": "task181-5532df03907f4d01ba472b544ea966f5",
+      "input": "Approximately two thirds were smokers and were randomized to be tested after either a 12-hr nicotine deprivation or administration of nicotine gum .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-ba4d23c673944ad4803df1e1fbef7c5c",
+      "input": "Nonparametric bootstrap sampling of costs/QALY ratios established the 95 % CI around the estimates .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-686966ff3aa0465ba2a9c98eabeb3999",
+      "input": "A standard general anaesthetic technique was employed throughout .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-67e34ad517d648b7897d1d81b3bc64fd",
+      "input": "In assessing the acute functional effect of bronchodilators , ΔsRAW-based criterion is preferable to FEV1-FVC-based criteria , being more closely related to bronchodilator-induced improvements of lung mechanics and dyspnea at rest .",
+      "output": [
+        "lung mechanics, dyspnea"
+      ]
+    },
+    {
+      "id": "task181-939df7b7e4a74c70addceacf26470d12",
+      "input": "Serum lactate levels were significantly high in 500 mg l⁻¹ group compared to control group .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-5e8a4ace05e8447dbb3282aa1af5fae1",
+      "input": "Further studies will incorporate individualized dosing based on pretreatment acetylator phenotyping .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-e28ad3a06ee1425ba0615876021f56a0",
+      "input": "Among the 273 children who were seen and weighed at the one-year follow-up visit , the rate of weight gain was 8 per cent greater for those receiving levamisole than for placebo-treated controls ( p = .06 ) .",
+      "output": [
+        "weight gain"
+      ]
+    },
+    {
+      "id": "task181-339081245d214206be60bc6680779f91",
+      "input": "This study was conducted to determine the long-term effect of flosequinan , a new orally administered arterial and venous dilator , on the clinical course of patients with moderate to severe congestive heart failure .",
+      "output": [
+        "long-term effect"
+      ]
+    },
+    {
+      "id": "task181-2a3e5333ba6a4dab81e2757f67497005",
+      "input": "All urodynamic parameters significantly improved in group 1 .",
+      "output": [
+        "urodynamic parameters"
+      ]
+    },
+    {
+      "id": "task181-36fb1d0ffdfc424b8d9039031102898c",
+      "input": "Participants were 58 children ( 46 boys ) with autism between 3 and 4 years of age .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-5880934f016840b3a38ecf12742b691a",
+      "input": "These findings suggest clinically significant benefits of actively treating JA and SP skills in young children with autism .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-b8ae8103446e4005a9e14a19cc6375c4",
+      "input": "Little evidence has been published for the nondiabetic population .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-2fcacfff33ab4286af8516b5191587fa",
+      "input": "A physiotherapy service to an emergency extended care unit does not decrease admission rates to hospital : a randomised trial .",
+      "output": [
+        "admission rates"
+      ]
+    },
+    {
+      "id": "task181-68ff5b61f57e49239a2bc50cc9e799f8",
+      "input": "[ The effect of ionic and nonionic x-ray contrast media on myocardial perfusion and myocardial function ] .",
+      "output": [
+        "myocardial perfusion, myocardial function"
+      ]
+    },
+    {
+      "id": "task181-1893a5a6d87a4a768822d1f03c958689",
+      "input": "There is an increasing amount of evidence showing that physical activity and sun exposure are effective coadjuvant treatments for patients with mild to moderate depression .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-973175a6afa04d24a3c9a9e0178976d4",
+      "input": "We conclude that amonafide is somewhat active in previously untreated breast cancer patients .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-4f3fe3fd1ad847cc890f5721ca9b228b",
+      "input": "A set of five factors were found to consistently predict depression at the following assessment .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-d552cc0015ed434bb514deb4328be442",
+      "input": "Antipyrine reacts quickly with hydroxyl radicals to form para- and ortho-hydroxyantipyrine .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-7646c914a872420abdcc7d5406bdbffe",
+      "input": "However , deterioration in some responders with time suggests the need for maintenance protocols .",
+      "output": [
+        "deterioration"
+      ]
+    },
+    {
+      "id": "task181-cffa63f04aa547639e0432d57796e7cd",
+      "input": "Time-varying smoking abstinence predicts lower depressive symptoms following smoking cessation treatment .",
+      "output": [
+        "depressive symptoms"
+      ]
+    },
+    {
+      "id": "task181-fae82e8cec10437a9cc26bf2b7f18190",
+      "input": "Participants were 195 Veterans .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-17f38062a84f428ca7988409d2a3e03c",
+      "input": "After treatment 11 group 1 patients ( 78.6 % ) had a partial or full response to posterior tibial nerve stimulation but only 2 ( 14.3 % ) in group 2 had a partial response ( p = 0.002 ) .",
+      "output": [
+        "response"
+      ]
+    },
+    {
+      "id": "task181-3c59a7bd33724b46ba49a0a20d779d3b",
+      "input": "Among the domains of WHOQoL , a significant difference was shown in physical health/independence and general perception of QoL , with the experimental group demonstrating better functioning .",
+      "output": [
+        "WHOQoL, QoL"
+      ]
+    },
+    {
+      "id": "task181-85fe907c0e5d4b20900a42508fc490b4",
+      "input": "Another clinical assessment was done 3 months after the first followup .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-f6cb5ca1cf9d47c9a414f95c644ce629",
+      "input": "All participants received medical/nursing care as required .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-d80d1d398dd0452a8fbbfc4a0f576ddd",
+      "input": "We used national data from the Medical Expenditure Panel Survey linked to the National Health Interview Survey and a study-specific survey to estimate the annual utilization and costs for health care , school , ASD-related therapy , family-coordinated services , as well as caregiver time in children aged 3 to 17 years , with and without parent-reported ASD .",
+      "output": [
+        "utilization, costs, time"
+      ]
+    },
+    {
+      "id": "task181-571a6a8aae2a4a27b89d303a2933930d",
+      "input": "The patients suffered from partial or total intestinal obstruction , necrotizing enterocolitis or pyloric stenosis.All infants were fasting and studied during periods of at least one hour .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-a8d30e149e7c4d8b87437ccf234249ee",
+      "input": "To develop a cycle-based risk prediction model for neutropenic complications ( NC ) during chemotherapy with doxorubicin ( DOX ) or a pegylated liposomal formulation ( PLD ) for patients with metastatic breast cancer ( MBC ) .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-a2687aafb0464f5fb4cbbb85e9f817d1",
+      "input": "Inclusion criteria were known vascular disease or diabetes plus one other cardiovascular risk factor , exclusion criteria included heart failure or known impaired left ventricular function , dipstick-positive proteinuria ( > 1+ ) , and serum creatinine > 2.3 mg/dl ( 200 microM ) .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-4b3bf4d3a0d24e46b34c94af8e467b5f",
+      "input": "The effects of 12 weeks of antioxidant supplementation on exercise-induced oxidative stress were investigated in older adults ( 60 ( SE 1 ) years ; BMI 26 ( SE 1 ) kg/m ( 2 ) ) .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-dc07c536ff8c4ac39604754a4eea7ac0",
+      "input": "Both groups received 24 months of 1,200 mg of calcium and 400 IU of vitamin D daily and 35 mg of risedronate weekly , and the exercise group additionally had ST exercises twice weekly .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-60fd193d12d94c2486f5f7d965d3f7ad",
+      "input": "No significant differences in resolution of symptoms were noted between treatment groups .",
+      "output": [
+        "resolution of symptoms"
+      ]
+    },
+    {
+      "id": "task181-51bce2745d694e9b86fb88c4a3967a8c",
+      "input": "Effects of mild physical exercise on serum lipoproteins and metabolites of arachidonic acid : a controlled randomised trial in middle aged men .",
+      "output": [
+        "serum lipoproteins, metabolites of arachidonic acid"
+      ]
+    },
+    {
+      "id": "task181-4b461f126fcb4ac6a02f00b31f8cdaf5",
+      "input": "Patients under each drug condition were compared with controls to assess normalization effects .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-1658c4772b34424f94663e639208752c",
+      "input": "Improvement in outcomes appeared to be more closely associated with the patient 's severity of psychological distress .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-044fe6c6bc454850977ae7ab3090d683",
+      "input": "Followup was done with diuretic scanning at 3 , 6 , 9 and 12 months and then yearly , and thereafter with diuretic renography .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-a62b4bb1f33d457fb52ca93025b8c840",
+      "input": "The question of whether abstinence during the months following a planned quit attempt exacerbates or improves depressive symptoms is an important clinical issue .",
+      "output": [
+        "depressive symptoms"
+      ]
+    },
+    {
+      "id": "task181-d6792bd69f264bf9b417d437c291722d",
+      "input": "We present a novel Bayesian adaptive comparative effectiveness trial comparing three treatments for status epilepticus that uses adaptive randomization with potential early stopping .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-5ab191ed88ea4a26b01f2bdc1f3bcb88",
+      "input": "The physiotherapy group also received physiotherapy assessment/intervention .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-1e64d8c3c37e4a87a6a0bbd204005ac1",
+      "input": "Baseline microalbuminuria predicted subsequent clinical proteinuria for the study participants overall ( adjusted odds ratio [ OR ] , 17.5 ; 95 % confidence interval [ CI ] , 12.6 to 24.4 ) , in participants without diabetes ( OR , 16.7 ; 95 % CI , 8.6 to 32.4 ) , and in participants with diabetes ( OR , 18.2 ; 95 % CI , 12.4 to 26.7 ) .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-f1a47fd3390b49cd9aa7006e009fdee9",
+      "input": "Antipyretic treatment had no effect on fever clearance and therefore should be used cautiously in the treatment of malaria .",
+      "output": [
+        "fever clearance"
+      ]
+    },
+    {
+      "id": "task181-62e5ae5671a747c7a8d6ad69dff756f8",
+      "input": "This study aimed to investigate the course of depression for patients with recently diagnosed rheumatoid arthritis ( RA ) and to investigate predictors of depression .",
+      "output": [
+        "course of depression"
+      ]
+    },
+    {
+      "id": "task181-29cbf30859c040099f22fc0f54cf3996",
+      "input": "We have compared the efficacy of granisetron with perphenazine in the prevention of vomiting after tonsillectomy with or without adenoidectomy in children .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-a5f8aaf40d0d4107afb30f71f17f8701",
+      "input": "Quantitative muscle strength testing sum scores declined in both treatment groups , -0.2 % for methotrexate and -3.4 % for placebo ( 95 % confidence interval = -2.5 % to +9.1 % for difference ) .",
+      "output": [
+        "muscle strength testing sum scores"
+      ]
+    },
+    {
+      "id": "task181-1f3536bebd6045969382b696779b36b2",
+      "input": "In patients with MDS or in the remission-induction phase of chemotherapy , the numbers of cases with probable or possible infections were lower in the itraconazole group than in the fluconazole group , whereas no difference was seen in patients with AML or in the consolidation phase of therapy .",
+      "output": [
+        "infections"
+      ]
+    },
+    {
+      "id": "task181-b5c1948ea85e40edbdaa866a08d596ff",
+      "input": "Outcomes improved with regular class attendance .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-513551773a4947c1b7da66b4d6c3d4ea",
+      "input": "The Junior Detective Training Program appeared to be effective in enhancing the social skills and emotional understanding of children with AS .",
+      "output": [
+        "social skills, emotional understanding"
+      ]
+    },
+    {
+      "id": "task181-aea2ddaf23014c24b6f2af2c0ccea3c9",
+      "input": "This was a randomised non-inferiority trial carried out in a school-based clinic in New Zealand .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-2baf1614e0d044c790327b94f1df219e",
+      "input": "The in vitro assay showed similar solubility after the in vitro digestion and similar transport across Caco-2 cells .",
+      "output": [
+        "solubility"
+      ]
+    },
+    {
+      "id": "task181-57c0d694b05142528bda5458cd4073fb",
+      "input": "ΔsRAW correlated with changes of intrathoracic gas volume ( ΔITGV ) ( r=0.61 ; p < 0.001 ) , residual volume ( ΔRV ) ( r=0.60 ; p < 0.001 ) , ΔFVC ( r=0.44 ; p=0.001 ) , and ΔVAS ( r=0.73 ; p < 0.001 ) , while ΔFEV1 correlated only with ΔFVC ( r=0.34 ; p=0.008 ) .",
+      "output": [
+        "intrathoracic gas volume, residual volume, ΔFVC, ΔVAS, ΔFEV1"
+      ]
+    },
+    {
+      "id": "task181-575e507e431641199bf9b8afaba54ac2",
+      "input": "Role of posterior tibial nerve stimulation in the treatment of refractory monosymptomatic nocturnal enuresis : a pilot study .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-388b8f5b3a2e4f03a35900588fce3bcd",
+      "input": "On two days , 60 COPD patients underwent dyspnea evaluation ( VAS score ) and pulmonary function testing at baseline and one hour after placebo or 300μg indacaterol administration .",
+      "output": [
+        "VAS score"
+      ]
+    },
+    {
+      "id": "task181-79460eee205e4778a3a9892aee8d6213",
+      "input": "The effect of weight training on bone mineral density and bone turnover in postmenopausal breast cancer survivors with bone loss : a 24-month randomized controlled trial .",
+      "output": [
+        "bone mineral density, bone turnover"
+      ]
+    },
+    {
+      "id": "task181-d67b443870c144f8987d02617e27b1ee",
+      "input": "Patients could not have visceral crisis .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-cdda38d798684c939cecf6a04e0f2ce5",
+      "input": "A precycle risk score from > or =25 to < 40 for a given patient was identified as being the optimal threshold for sensitivity ( 58.0 % ) and specificity ( 78.7 % ) .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-f9986a49c86840d88c478df9c7cc550b",
+      "input": "Lack of blinding as a result of different treatment schedules may have confounded results .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-84fcb0042b204fa3a8529b48c5fee390",
+      "input": "Individuals with ASD performed at greater than chance levels on both metaphor types , although their performance was lower than TD participants .",
+      "output": [
+        "not found"
+      ]
+    },
+    {
+      "id": "task181-282142823f654f8e81662e5df6a703e8",
+      "input": "Microalbuminuria itself predicts clinical proteinuria in nondiabetic and in diabetic people .",
+      "output": [
+        "proteinuria"
+      ]
+    },
+    {
+      "id": "task181-c7788a83ae1a4dbc94f4a51228fa506c",
+      "input": "When response was analyzed by hematological toxicity , there was a 35.7 % response if patients had leukopenia grade 3/4 ( versus 8.3 % , P = 0.08 ) .",
+      "output": [
+        "hematological toxicity"
+      ]
+    },
+    {
+      "id": "task181-0ed3005590f6456eb076eb1bccc564e1",
+      "input": "Both patient groups shared decreased precuneus activation .",
+      "output": [
+        "precuneus activation"
+      ]
+    }
+  ],
+  "Instance License": [
+    "Unknown"
+  ]
+}

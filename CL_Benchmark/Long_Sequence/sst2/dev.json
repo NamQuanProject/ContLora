@@ -1,0 +1,1609 @@
+{
+  "Definition": [
+    "Make a judgement on the sentiment of the given text.\n"
+  ],
+  "Positive Examples": [],
+  "Negative Examples": [],
+  "Instances": [
+    {
+      "input": "Text: descends into sub-tarantino cuteness ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: infidelity ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: its originality ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: difficult ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: nobody in the viewing audience cares ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: , well-shaped dramas ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: 's a reason the studio did n't offer an advance screening . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: a ravishing , baroque beauty ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: must have been lost in the translation . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: giant step backward ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: of hollywood fluff ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: audiences are advised to sit near the back and squint to avoid noticing some truly egregious lip-non-synching , but otherwise the production is suitably elegant . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: ver wiel 's ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: this modern mob music drama ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: stirring visual sequence ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: a historically significant , and personal , episode ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: ugly to look at and not a hollywood product ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: the trouble with making this queen a thoroughly modern maiden is that it also makes her appear foolish and shallow rather than , as was more likely , a victim of mental illness . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: turn down a big bowl of that ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: it 's just too dry and too placid ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: its funny , moving yarn ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: rising star jake gyllenhaal ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: runs on the pure adrenalin of pacino 's performance ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: on a true and historically significant story ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: unfunny comedy ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: sharp as a samurai sword ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: an odd but ultimately satisfying blend ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: this 20th anniversary edition of the film ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: zoning ordinances to protect your community from the dullest science fiction ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: the results are honest ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: whose meaning and ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: , smoky and inviting ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: easy feel-good sentiments ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: obvious cliches ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: what makes salton sea surprisingly engrossing is that caruso takes an atypically hypnotic approach to a world that 's often handled in fast-edit , hopped-up fashion . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: just too silly and ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: kids will love its fantasy and adventure , and ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: you ca n't wait to see end . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: take ( its ) earnest errors and hard-won rewards over the bombastic self-glorification of other feel-good fiascos like antwone fisher or the emperor 's club any time ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: s1m0ne 's satire is not subtle , ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: some serious suspense ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: frames ) profound ethical and philosophical questions in the form of dazzling pop entertainment ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: legal battle ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: the characters are paper thin and ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: transported into the life of wladyslaw szpilman , who is not only a pianist , but a good human being ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: truths ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: some of the characters die and others do n't , and the film pretends that those living have learned some sort of lesson , and , really , nobody in the viewing audience cares ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: sloppily ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: makes the movie special ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: if you 're in the right b-movie frame of mind , it may just scare the pants off you . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: it goes on for too long and bogs down in a surfeit of characters and unnecessary subplots . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: evelyn may be based on a true and historically significant story , but the filmmakers have made every effort to disguise it as an unimaginative screenwriter 's invention . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: honestly nice little film ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: wo n't be disappointed ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: to be influenced chiefly by humanity 's greatest shame , reality shows -- reality shows for god 's sake ! ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: the old boy 's characters more quick-witted than any english lit ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: the high-concept scenario soon proves preposterous , the acting is robotically italicized , and truth-in-advertising hounds take note ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: by that old familiar feeling of ` let 's get this thing over with ' ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: about mad queens , obsessive relationships , and rampant adultery ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: the dv revolution has cheapened the artistry of making a film ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: 's the sweet cinderella story ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: , `` far from heaven '' is a masterpiece . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: with wit it plays like a reading from bartlett 's familiar quotations ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: the shallow sensationalism characteristic ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: inspiring and pure joy ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: character portrait , romantic comedy and beat-the-clock thriller ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: luckiest stroke ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: squirm-inducing fish-out-of-water formula ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: thoughtful without having much dramatic impact ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: even the stuffiest cinema goers will laugh their *** off for an hour-and-a-half ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: although this idea is `` new '' the results are tired ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: romp that will have viewers guessing just who 's being conned right up to the finale ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: seems to be missing a great deal of the acerbic repartee of the play . '' ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: purely enjoyable that you might not even notice it ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: franco is an excellent choice for the walled-off but combustible hustler , but ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: is a nicely handled affair , a film about human darkness but etched with a light ( yet unsentimental ) touch ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: contains very few laughs and even less surprises . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: to the soggy performances ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: keeps us riveted with every painful nuance , unexpected flashes of dark comedy and the character 's gripping humanity ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: happy listening to movies ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: good one ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: you can take the grandkids or the grandparents and never worry about anyone being bored ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: this is as lax and limp a comedy as i 've seen in a while , a meander through worn-out material . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: , vapid and devoid ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: an insultingly inept and artificial examination of grief and its impacts upon the relationships of the survivors ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: this mistaken-identity picture is so film-culture referential that the final product is a ghost . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: all end in someone screaming ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: appears to have been modeled on the worst revenge-of-the-nerds clichés the filmmakers could dredge up . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: john hughes comedy ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: heroic deserves a look ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: , jackass lacks aspirations of social upheaval . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: each scene drags , underscoring the obvious , and sentiment is slathered on top . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: too many story lines ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: is philosophy , illustrated through everyday events ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: member ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: for touched by an angel simplicity ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: bring ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: a stale , overused cocktail ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: has a terrific look ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: fresh by an intelligent screenplay and gripping performances ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: enthusiastically invokes the percussion rhythm , the brass soul and the sense of fierce competition that helps make great marching bands half the fun of college football games . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: weirdly ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: most inventive ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: too little excitement and ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: edits ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: the power of strong voices ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: is well established ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: what 's most refreshing about real women have curves ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: crossed off the list of ideas for the inevitable future sequels ( hey , do n't shoot the messenger ) ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: one of the most unpleasant things the studio ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: i suggest that the wayward wooden one end it all by stuffing himself into an electric pencil sharpener ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: bounds along with the rat-a-tat energy of `` his girl friday , '' maintaining a light touch while tackling serious themes . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: wholesome ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: surprising highs , sorrowful lows and hidden impulsive niches ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: assume is just another day of brit cinema ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: you 'll derive from this choppy and sloppy affair ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: while clearly a manipulative film , emerges as powerful rather than cloying ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: 's no disguising this as one of the worst films of the summer . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: the israeli/palestinian conflict as ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: takes hold and grips ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: to what is almost certainly going to go down as the worst -- and only -- killer website movie of this or any other year ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: making it relatively effortless to read and follow the action at the same time ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: in the end , the movie bogs down in insignificance , saying nothing about kennedy 's assassination and revealing nothing about the pathology it pretends to investigate . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: little more than preliminary notes for a science-fiction horror film ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: drama , ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: in its own aloof , unreachable way it 's so fascinating you wo n't be able to look away for a second . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: a minor miracle of self-expression ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: fairly ludicrous plot ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: provide its keenest pleasures to those familiar with bombay musicals ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: is playful but highly studied and dependent for its success on a patient viewer . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: is smart and entirely charming ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: a movie that will thrill you , touch you and make you laugh as well . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: the production details are lavish ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: is exceedingly pleasant ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: have been any easier to sit through than this hastily dubbed disaster ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: romantic comedy and dogme 95 filmmaking may seem odd bedfellows , but they turn out to be delightfully compatible here . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: invented ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: thoroughly enjoyable , heartfelt ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: quitting , however , manages just to be depressing , as the lead actor phones in his autobiographical performance . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: but then again , i hate myself most mornings . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: if you are in the mood for an intelligent weepy ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: he 's easy to like and always leaves us laughing ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: to imagine acting that could be any flatter ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: you may be surprised at the variety of tones in spielberg 's work . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: wrapping the theater in a cold blanket of urban desperation ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: do we really need another film that praises female self-sacrifice ? ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: suffering ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: ill at ease sharing the same scene ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: pleasing the crowds ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: is often preachy and ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: sophisticated in the worst way ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: the unmentionable ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: immensely ambitious , ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: slump ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: truly distinctive and a deeply pertinent ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: made a great saturday night live sketch , but a great movie it is not ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: the direction has a fluid , no-nonsense authority ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: certainly wo n't be remembered as one of ( witherspoon 's ) better films . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: has a delightfully dour , deadpan tone and stylistic consistency . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: is surely the funniest and most accurate depiction of writer ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: amusing us ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: hoffman waits too long to turn his movie in an unexpected direction , and even then his tone retains a genteel , prep-school quality that feels dusty and leatherbound . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: tense , terrific , sweaty-palmed fun . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: still , the updated dickensian sensibility of writer craig bartlett 's story is appealing . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: damaged-goods ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: very funny , heartwarming film ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: lovely and ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: shining with all the usual spielberg flair , expertly ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: auto focus bears out as your typical junkie opera ... ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: a good thriller . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: everything too safe ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: balanced film ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: that 's there to scare while we delight in the images ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: honoring ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: played this story straight ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: enticing prospect ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: it 's all bluster -- in the end it 's as sweet as greenfingers ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: to no particularly memorable effect ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: japanese epic ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: happy times maintains an appealing veneer without becoming too cute about it . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: good-looking but ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: a delightful lark for history buffs ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: writer and director otar iosseliani 's pleasant tale about a factory worker who escapes for a holiday in venice reveals how we all need a playful respite from the grind to refresh our souls . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: pokes fun at the same easy targets as other rowdy raunch-fests -- farts , boobs , unmentionables -- without much success ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: acting that heralds something special ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: very moving and revelatory ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: lavish period scenery ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: this fascinating look ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: got as potent a topic as ever here ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: ; not the craven of ' a nightmare on elm street ' or ` the hills have eyes , ' ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: is a dazzling conceptual feat ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: comic set ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: feel like running out screaming ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: the film is deadly dull ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: a moving , if uneven , success . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: anchors the film with his effortless performance and that trademark grin of his -- so perfect for a ballplayer ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: seems to have forgotten everything he ever knew about generating suspense ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: a troubled and determined homicide cop ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: ca n't help but feel ` stoked ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: amusing and unexpectedly insightful ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: with a core of decency ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: the sum ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: extreme action-packed film ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: does n't do more than expand a tv show to movie length . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: sends you away a believer again and quite cheered at just that . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: with a tighter editorial process and firmer direction this material could work , especially since the actresses in the lead roles are all more than competent ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: the most repugnant adaptation of a classic text since roland joffé and demi moore ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: what sets ms. birot 's film apart from others in the genre is a greater attention to the parents -- and particularly the fateful fathers -- in the emotional evolution of the two bewitched adolescents . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: even when there are lulls , the emotions seem authentic , and the picture is so lovely toward the end ... you almost do n't notice the 129-minute running time . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: have a good time ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: the dimming of a certain ambition ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: it establishes its ominous mood and tension swiftly , and if the suspense never rises to a higher level , it is nevertheless maintained throughout . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: the increasingly diverse french director ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: cruel but weirdly likable ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: recent hollywood trip tripe ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: to be quirky and funny that the strain is all too evident ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: goodfellas ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: high-profile ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: less compelling than the circumstances of its making ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: remains a loosely tied series of vignettes which only prove that ` zany ' does n't necessarily mean ` funny . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: extraordinary debut from josh koury ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: bang your head on the seat in front of you , at its cluelessness , at its idiocy , at its utterly misplaced earnestness ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: watchable . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: terrifically entertaining ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: , sex with strangers is a success . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: is a fragmented film ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: most of his budget ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: tortured husband ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: is in his element ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: maudlin ending ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: to break the tedium ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: screams ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: tired , unnecessary retread ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: the phoniness of female-bonding pictures like divine secrets of the ya-ya sisterhood ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: watching this film , one is left with the inescapable conclusion that hitchens ' obsession with kissinger is , at bottom , a sophisticated flower child 's desire to purge the world of the tooth and claw of human power . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: this distinguished actor would stoop so low ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: the new film of anton chekhov 's the cherry orchard ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: 's just tediously bad ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: 's really an exercise in gross romanticization of the delusional personality type ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: 's denial of sincere grief and mourning in favor of bogus spiritualism ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: sweet time building ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: , changing lanes is also a film of freshness , imagination and insight . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: , wendigo , larry fessenden 's spooky new thriller , is a refreshingly smart and newfangled variation on several themes derived from far less sophisticated and knowing horror films . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: as darkly funny , energetic , ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: funny little film ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: the overall fabric is hypnotic , and ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: have completely forgotten the movie by the time you get back to your car in the parking lot ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: wanders ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: all the heart of a porno flick ( but none of the sheer lust ) ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: are just too many characters saying too many clever things and getting into too many pointless situations ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: finely crafted , ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: contradiction ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: may be wondering what all that jazz was about `` chicago '' in 2002 . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: flat dialogue ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: plain , unimaginative ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: gets bogged down over 140 minutes . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: killer website movie ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: the interviews that follow , with the practitioners of this ancient indian practice , are as subtle and as enigmatic ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: joy and energy ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: a bang-up job ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: a cruel but weirdly likable wasp matron ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: artsy and ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: fondness for fancy split-screen , stuttering editing and pompous references to wittgenstein and kirkegaard ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: incompetent ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: , the director uses the last act to reel in the audience since its poignancy hooks us completely . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: deemed important enough to make a film in which someone has to be hired to portray richard dawson ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: ` the country bears ' should never have been brought out of hibernation ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: tackled a meaty subject ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: standing by yourself is haunting ... ( it 's ) what punk rock music used to be , and what the video medium could use more of : spirit , perception , conviction . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: sit through , enjoy on a certain level and ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: inconsistent , meandering , and sometimes dry plot ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: desperate attempt ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: strangely sinister happy ending ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: worse than you can imagine ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: an extremely funny , ultimately heartbreaking look at life in contemporary china . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: the story is a rather simplistic one : grief drives her , love drives him , and a second chance to find love in the most unlikely place - it struck a chord in me . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: pompous references ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: good intentions ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: there are flaws , but also stretches of impact and moments of awe ; we 're wrapped up in the characters , how they make their choices , and why . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: a cinematic year already littered with celluloid garbage ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: with minimal imagination ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: sweetness ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: macabre ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: be put to sleep or bewildered by the artsy and often pointless visuals ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: in an increasingly important film industry and worth the look ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: a compelling yarn , but not quite a ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: frantic , virulent and foul-natured ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: a modestly made but profoundly moving documentary ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: a huge disappointment coming , as it does , ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: is such a blip on the year 's radar screen that it 's tempting just to go with it for the ride . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: it is ok for a movie to be something of a sitcom apparatus , if the lines work , the humor has point and the actors are humanly engaged ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: her fearlessness ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: under-inspired , overblown enterprise that gives hollywood sequels a bad name ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: are insightful enough to be fondly remembered in the endlessly challenging maze of moviegoing ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: features fincher 's characteristically startling visual style and an almost palpable sense of intensity . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: this rush to profits has created a predictably efficient piece of business notable largely for its overwhelming creepiness , for an eagerness to create images you wish you had n't seen , which , in this day and age , is of course the point . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: a hugely rewarding experience that 's every bit as enlightening , insightful and entertaining as grant 's two best films -- four weddings and a funeral and bridget jones 's diary ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: excellent ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: plenty of warmth to go around , with music and laughter and the love of family . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: refreshingly realistic ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: just that it 's so not-at-all-good ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: vulgar ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: what he 's already done way too often ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: a bold ( and lovely ) experiment ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: with a tighter editorial process and firmer direction this material could work , especially since the actresses in the lead roles are all more than competent , but as is , personal velocity seems to be idling in neutral . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: will thrill you , touch you and make you ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: the man and ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: the attempt to build up a pressure cooker of horrified awe ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: only had a week to live ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: his machismo ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: , his most personal work yet . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: philippe , who makes oliver far more interesting than the character 's lines would suggest , and sarandon , who could n't be better as a cruel but weirdly likable wasp matron ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: 's its first sign of trouble ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: , the characters move with grace and panache ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: with fewer deliberate laughs , more inadvertent ones and stunningly trite songs ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: created a breathtakingly assured and stylish work of spare dialogue and acute expressiveness ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: the comedy death to smoochy is a rancorous curiosity : a movie without an apparent audience . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: ` the war of the roses , ' trailer-trash style . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: a woozy quality to the manner of the storytelling , which undercuts the devastatingly telling impact of utter loss personified in the film 's simple title ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: gets its greatest play from the timeless spectacle of people really talking to each other ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: an intricate plot ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: for an all-around good time at the movies this summer ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: messy and frustrating , ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: what 's invigorating about it is that it does n't give a damn . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: ( kline 's ) utterly convincing -- and deeply appealing -- as a noble teacher who embraces a strict moral code , and ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: manages never to grow boring ... which proves that rohmer still has a sense of his audience ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: an elegant and sly deadpan ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: this was lazy but enjoyable ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: gritty realism , crisp storytelling and radiant compassion that effortlessly draws you in ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: it has a tremendous , offbeat sense of style and humor that suggests he was influenced by some of the filmmakers who have directed him , especially the coen brothers and steven soderbergh ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: that 's so mechanical you can smell the grease on the plot ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: reopens an interesting controversy and ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: , it 'll probably be in video stores by christmas , and it might just be better suited to a night in the living room than a night at the movies . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: fascinates ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: are no less a menace to society than the film 's characters . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: without much interest in the elizabethans ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: , intelligent ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: tries to be smart ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: never finds its tone and several scenes run too long . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: telegraphed in the most blithe exchanges gives the film its lingering tug ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: more than a ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: to truly capture the terrifying angst of the modern working man without turning the film into a cheap thriller , a dumb comedy or a sappy ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: so bland ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: intelligent high school ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: a minor-league soccer remake of the longest yard . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: press the delete key . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: a film centering on a traditional indian wedding in contemporary new delhi may not sound like specialized fare ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: ugly and mindless ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: thematic resonance ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: a chilling tale of one of the great crimes ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: bigger than yourself ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: barlow ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: is also a work of deft and subtle poetry ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: wondrously creative ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: an extraordinary film , not least ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: a lot of problems ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: downer ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: comes to dreaming up romantic comedies ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: frailty fascinates ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: may as well be called `` jar-jar binks : the movie . '' ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: packed with subplots involving the various silbersteins that it feels more like the pilot episode of a tv series than a feature film ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: , interest can not be revived . ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: are n't likely to leave a lasting impression ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: the obvious cliches ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: a beautiful , timeless and universal tale of heated passions ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: succeed merrily at their noble endeavor . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: little mermaid ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: warm . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: is an inspirational love story ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: is dark , brooding and slow , and ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: inept direction , pathetic acting , poorly dubbed dialogue and murky cinematography ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: should be themselves ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: crucifixion ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: at 78 minutes it just zings along with vibrance and warmth . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: are simply intoxicating ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: a $ 40 million version of a game you 're more likely to enjoy on a computer ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: they are having so much fun ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: to include every top-notch british actor who did not appear in gosford park ( as well as one , ms. mirren , who did ) ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: more holes ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: uncompromising ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: finest kind ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: this is a superior horror flick . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: australian actor/director john polson and award-winning english cinematographer giles nuttgens make a terrific effort at disguising the obvious with energy and innovation . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: makes a better short story ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: will have a barrie good time ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: best work ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: amusing , sad and reflective ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: she gradually makes us believe she is kahlo ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: a uniquely sensual metaphorical dramatization of sexual obsession ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: to the perkiness of witherspoon ( who is always a joy to watch , even when her material is not first-rate ) ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: oscar-worthy ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: reek of a script ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: in freshening the play ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: bravado kathy ! ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: elevates the material above pat inspirational status and gives it a sturdiness and solidity that we 've long associated with washington the actor . ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: occasionally interesting ",
+      "output": "Bad"
+    },
+    {
+      "input": "Text: can honestly describe as looking , sounding and simply feeling like no other film in recent history ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: dramatize life 's messiness from inside out , in all its strange quirks ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: frailty '' has been written so well , that even a simple `` goddammit ! '' ",
+      "output": "Good"
+    },
+    {
+      "input": "Text: the lack of linearity ",
+      "output": "Bad"
+    }
+  ]
+}

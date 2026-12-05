@@ -1,0 +1,209 @@
+{
+  "Definition": [
+    "Given a pair of sentences 1 and 2, identify the relationship between them."
+  ],
+  "Positive Examples": [],
+  "Negative Examples": [],
+  "Instances": [
+    {
+      "input": "sentence 1: A: Oh, oh yeah, and every time you see one hit on the side of the road you say is that my cat. B: Uh-huh. A: And you go crazy thinking it might be yours. B: Right, well I didn't realize my husband was such a sucker for animals until I brought one home one night.\nsentence 2: her husband was such a sucker for animals",
+      "output": "entailment"
+    },
+    {
+      "input": "sentence 1: B: And I've worked in the hospital for fifteen years and I've taken care of a few AIDS patients. A: Uh-huh. B: Uh, when they asked us did we want to, uh, keep it the same or, uh, spend more, spend less, uh, I think right now what they're spending is adequate. Uh, for my personal opinion. Uh, because I think it's something that's going to take them a while to come up with a, uh, vaccine for. A: Yeah.  Uh-huh.  Uh-huh. B: I don't think it's going to be that easy to come up with\nsentence 2: it is going to be that easy to come up with",
+      "output": "contradiction"
+    },
+    {
+      "input": "sentence 1: However, I will let the gynandrous renegade stay here under one condition. If Penumbra questions either of us, we will not lie. If she suspects Crevecoeur is here and asks we let him go back.\nsentence 2: Crevecoeur is here",
+      "output": "entailment"
+    },
+    {
+      "input": "sentence 1: B: I understand we are doing care of the elderly, right? A: Yes. B: And how do you feel about putting someone in the nursing home? A: Well, I don't think that uh, any of my relatives would really like to go there.\nsentence 2: some of her relatives would really like to go there",
+      "output": "contradiction"
+    },
+    {
+      "input": "sentence 1: I can't afford to get bogged down in the weeds. But at least you know she did leave. Maybe a coincidence maybe the two girls talked on the phone decided they 'd both had enough.\nsentence 2: the two girls had both had enough",
+      "output": "neutral"
+    },
+    {
+      "input": "sentence 1: And why bother to write anyway? What was there to say? Mary had some vague idea that Adam's parents might suspect he was down here and come to see him.\nsentence 2: Adam was down here",
+      "output": "entailment"
+    },
+    {
+      "input": "sentence 1: B: I mean, you can't guarantee that they wouldn't escape from prison and do it again. A: Right.  And then do it all over again.  Uh-huh. B: And I don't think that rehabilitation is effective.\nsentence 2: rehabilitation is effective",
+      "output": "contradiction"
+    },
+    {
+      "input": "sentence 1: Nevertheless, her heart sank at the thought of spending an evening with him in his present state of mind, and she was tempted to invent a sore throat in order to get out of it. But he had been very helpful over the Puddephat business, she admitted to herself, and his moods were unpredictable - he might be on top of the world by the time he arrived at the cinema. ``I'm still keen if you are '' she said brightly pretending she had not noticed anything was amiss.\nsentence 2: something was amiss",
+      "output": "entailment"
+    },
+    {
+      "input": "sentence 1: A: Well, presumably those who find out such information, if they are doing it, I would prefer to not to be known, and, I mean, you know, the classic, oh, I don't know C I  conspiracy theories or whatever, would have such parties trying to do it without your knowledge. So there's,, things that invade that second type of privacy where you do know about them and possibly things that invade that second type of privacy without you knowing about it, and I can't talk about the second one other than to generate paranoia. It's a surmise and, I'd like to think that it's quite low, at least in this country. B: to surmise. It is there. A: I don't think I'd like the KGB monitoring my phone or anything like that.\nsentence 2: he would like the KGB monitoring his phone",
+      "output": "contradiction"
+    },
+    {
+      "input": "sentence 1: ``That's good.'' Ruth stood looking at her. Rachaela could imagine Emma would have been all congratulations and the joys of womanhood.\nsentence 2: Emma would have been all congratulations and the joys of womanhood",
+      "output": "entailment"
+    },
+    {
+      "input": "sentence 1: ``You 've heard something like that before. Haven't you, Jimmy?'' Jimmy had been shaken by those sounds more shaken than the others for good reason but Cardiff could see that he was unprepared to show it as he pushed himself away from the reception counter.\nsentence 2: Jimmy was unprepared to show he had been shaken",
+      "output": "entailment"
+    },
+    {
+      "input": "sentence 1: Miss Martindale had had a school, but her rigid ideas and stern manner had frightened the children, and their parents had taken them away. And gradually the school declined, until she had to give it up and retire to end her days in the white cottage with the inevitable cat as her only companion. Breeze had never imagined that digging was such hard work.\nsentence 2: digging was such hard work",
+      "output": "entailment"
+    },
+    {
+      "input": "sentence 1: Then the silence in the Zoo became complete. Woil stared around him and then suddenly with a push of his wings raised himself into the air, turned, and landed ten feet away on the back of a green bench. Creggan could see that he was afraid and that his fear was making him terribly uncertain.\nsentence 2: Woil was afraid",
+      "output": "entailment"
+    },
+    {
+      "input": "sentence 1: You really don't know anything about me, do you, despite all that wallowing in my mind? As it happens I don't think I'm the right person to lead humanity into the future no.\nsentence 2: she is the right person to lead humanity into the future",
+      "output": "contradiction"
+    },
+    {
+      "input": "sentence 1: The Susweca. It means ``dragonfly'' in Sioux, you know. Did I ever tell you that's where Paul and I met?\nsentence 2: Susweca is where she and Paul met",
+      "output": "entailment"
+    },
+    {
+      "input": "sentence 1: Your honesty shines out of your face, my darling. It isn't your fault that cynical men like myself won't let themselves believe what they see! I just wish you could believe that Eddie's death was an accident and nothing to do with me.\nsentence 2: Eddie's death was an accident and nothing to do with him",
+      "output": "entailment"
+    },
+    {
+      "input": "sentence 1: A: No, not really. I spends a lot of time with our income tax, though. especially, this year and last year. Um, I have been married for just a few years, so I've had to really switch around from the EZ form to the, uh, B: Schedule A. A: Right. B: Well, yeah. A: All the deductions and all that. B: Did you notice that when they passed the new simplified tax act, it seemed like it made everything harder?\nsentence 2: when they passed the new simplified tax act  it seemed like it made everything harder",
+      "output": "entailment"
+    },
+    {
+      "input": "sentence 1: ``Oh, very well,'' he said wearily. He might have known that it was useless to argue with McAllister - her tongue was as long as her will was strong.\nsentence 2: it was useless to argue with McAllister",
+      "output": "entailment"
+    },
+    {
+      "input": "sentence 1: B: You know, back around, you know, in the twenties and thirties when they were growing up, uh, you know, they were all located together, in one small community. A: Right, right.  Right. B: And I mean when time went on the family grew and moved away and so forth. And now when they come together it's generally, you know, like say the kids of those people who are not, you know, anywhere near one another and I do not think they feel the closeness that they used to be there. Which is a shame\nsentence 2: they feel the closeness that they used to be there",
+      "output": "contradiction"
+    },
+    {
+      "input": "sentence 1: After the twelfth dot, two thirds of the way down the page, the transcript of this long session tails away into blank paper. I suppose what's happened is this. He has gone on staring out of the window thinking and she has gone on staring at him waiting with such absorption that neither of them noticed the tape had run out.\nsentence 2: the tape had run out",
+      "output": "entailment"
+    },
+    {
+      "input": "sentence 1: B: Oh, well that's good. A: but she really doesn't. Nobody thought she would adjust,\nsentence 2: she would adjust",
+      "output": "contradiction"
+    },
+    {
+      "input": "sentence 1: A: How do you feel about that. B: I don't really, I more, I don't know about the government as much as, uh, the people, uh, I wouldn't consider to be a threat at all and I really don't feel much like the Soviet Union itself is a threat anymore.\nsentence 2: the Soviet Union itself is a threat still",
+      "output": "contradiction"
+    },
+    {
+      "input": "sentence 1: B: That's true. A: So. B: Uh, the other argument is that the death penalty is a deterrent and I really don't, uh, agree with that. I don't think anyone who would commit uh, a crime that would get them the death penalty would stop at the moment and say, well, I was about to kill and dismember this person but, oh, if they catch me they're going to kill me so I better not do it. I just, don't think uh, that it works that way. A: Yeah.  I don't think it's done.\nsentence 2: it's done",
+      "output": "contradiction"
+    },
+    {
+      "input": "sentence 1: A: The one thing I sometimes wonder about, um, in civil cases is, uh, whether, especially sort of in, uh, maybe like product liability, or medical malpractice, where there's, um, sort of a very technical decision to be made sometimes B: Yes. A: you know, it's not just a matter um, of, you know, did this guy rip off this guy, and it's just a matter of interpreting a contract, it's sort of a matter of, um, you know, sometimes getting into very technical issues, and I wonder um, if the system works adequately in educating the jurors about, uh, whatever, um, you know, issue is under discussion. B: I don't think that they educate them enough to really know what's going on.\nsentence 2: they educate the jurors enough to really know what's going on",
+      "output": "contradiction"
+    },
+    {
+      "input": "sentence 1: I didn't really like the way the other boys treated him. I was new at the school and still observing, still beginning friendships. Perhaps Alec noticed that I did not ridicule him as the others did.\nsentence 2: he did not ridicule Alec as the others did",
+      "output": "entailment"
+    },
+    {
+      "input": "sentence 1: I'm sorry, I 've put you in an invidious position. If you're being run by Morton, he 'll want to hear all this. It won't do any harm but I 'd rather not give him food for thought because I consider him an idiot and I don't think he's capable of interpreting it correctly.\nsentence 2: Morton is capable of interpreting this food for thought correctly",
+      "output": "contradiction"
+    },
+    {
+      "input": "sentence 1: B: and both of those seem very easy to use compared to D Base. A: Uh-huh. Do you think D Base is more flexible or allows you to do more. Or do you think the others are pretty much compatible these days?\nsentence 2: the others are pretty much compatible these days",
+      "output": "neutral"
+    },
+    {
+      "input": "sentence 1: A: uh, but then when you quantify things and might also hold criminal trials for how many years is appropriate, uh, that they might leave it to somebody else who, uh, has expertise in that. B: Right, I agree, too. I don't think the jury should be the ones that put the sentencings down.\nsentence 2: the jury should be the ones that put the sentencings down",
+      "output": "contradiction"
+    },
+    {
+      "input": "sentence 1: ``Oh, my poor Folly... We 've been together for five years, Lexy and I - she practically holds that company together. Of course I gave her an ``A''. But that doesn't mean I'm having an affair with her.\nsentence 2: he is having an affair with Lexy",
+      "output": "contradiction"
+    },
+    {
+      "input": "sentence 1: B: No, it was, I didn't like the way it ended. A: I know, well the only reason I know why it ended is on Arsenio Hall one night, Christopher Reeves told, that, you know, B: Uh-huh. A: I can't believe they killed them.\nsentence 2: they killed them",
+      "output": "entailment"
+    },
+    {
+      "input": "sentence 1: It - the tractor, the boys and the bulbs in the earth - knew she had chosen for them and was coming back to them. Of course there was still love, there was healthy, growing love and its name was called Work. She had fallen in love with it so slowly and gently and sweetly that she had never noticed it had happened.\nsentence 2: falling in love had happened",
+      "output": "entailment"
+    },
+    {
+      "input": "sentence 1: B: but, uh, I can definitely, uh, see on down the road, you know, where we do have kids and are getting to that age, that's going to be a definite concern. A: Yeah, you talked before, about the school funding. I think there's only going to be one solution to school funding which I don't think will be necessarily the best way\nsentence 2: the one solution to school funding will be necessarily the best way",
+      "output": "contradiction"
+    },
+    {
+      "input": "sentence 1: At this time of year not much, it's been a dryish summer, and there's not a lot of water coming down. Say half a knot - and that's probably an over-estimate. If you say that a freely-floating body - and the weights would help a bit there because they'd keep it under water and out of any wind - moves down on the ebb at an average of a bit under two knots you'd not be far wrong.\nsentence 2: a freely-floating body moves down on the ebb at an average of a bit under two knots",
+      "output": "entailment"
+    },
+    {
+      "input": "sentence 1: He pulled occasionally, his arms tiring. Conker slowed a little, but the branches were coming too fast, he had to lean right forward and couldn't use his hands. He remembered the gate at the end of the track had time to hope it was open because he didn't think Conker could jump it.\nsentence 2: Conker could jump the gate",
+      "output": "contradiction"
+    },
+    {
+      "input": "sentence 1: B: That's what I've heard too. Uh, A: It seems bizarre to me. I don't quite understand it, although I think probably the worst thing that's happening at least the modern world today, is television.\nsentence 2: the worst thing that's happening in the modern world is television",
+      "output": "entailment"
+    },
+    {
+      "input": "sentence 1: B: Right. And they repacked the wheel bearings. A: and they repacked the the wheel bearings. Yeah but, uh, I've had considerable experience. you might say I'm, uh, uh, good back yard mechanic\nsentence 2: she is a good back yard mechanic",
+      "output": "entailment"
+    },
+    {
+      "input": "sentence 1: B: And, uh, I think they've all developed kind of an interest in reading also. A: That's re-, yeah. B: I'm not saying they read all the right things\nsentence 2: they read all the right things",
+      "output": "contradiction"
+    },
+    {
+      "input": "sentence 1: Jane ate without pausing. Hunger was an unknown experience. She had never imagined it could actually hurt.\nsentence 2: hunger could actually hurt",
+      "output": "entailment"
+    },
+    {
+      "input": "sentence 1: ``Look, lady, give me a break. I just deliver the stuff, I don't interview it for the Sunday papers.'' He waved the paper at her and even at a distance she could see that it said very little.\nsentence 2: the paper said very little",
+      "output": "entailment"
+    },
+    {
+      "input": "sentence 1: ``I wanted to tell you. But the Bookman asked me to keep our meeting a secret.'' How did you know I 'd met him?\nsentence 2: he had met the Bookman",
+      "output": "entailment"
+    },
+    {
+      "input": "sentence 1: A: I, that would have been stupid, B: Yeah. A: and I don't think we did it. Everything else we handled in this seemed to be perfectly right. I don't think they would have done that.\nsentence 2: they would have done that",
+      "output": "contradiction"
+    },
+    {
+      "input": "sentence 1: ``Ely,'' I said (that was her name and the first time I 'd ever used it), ``I want to be free.'' She looked stunned. I don't think she 'd considered this.\nsentence 2: Ely had considered him wanting to be free",
+      "output": "contradiction"
+    },
+    {
+      "input": "sentence 1: ``Do you mind if I use your phone?'' Ronni could see that Guido's brain was whirring.\nsentence 2: Guido's brain was whirring",
+      "output": "entailment"
+    },
+    {
+      "input": "sentence 1: Strasbourg, Vienna, Bucharest, Istanbul, not stopping, not looking back. I saw her tossing newly gauffred curls as the open roadster headed east, away from Ollie... Temporarily I managed to re-erect my jocular facade, but inside I was panicking. He could take her away I thought he could just do that he has such power to hurt me this little furry creature who hasn't even noticed that I 've given up the weed.\nsentence 2: he has given up the weed",
+      "output": "entailment"
+    },
+    {
+      "input": "sentence 1: A: Oh, yes. Animals have a way of talking. B: Alfie did. I tell you if I could have gotten a hold of that cat that day. A: I don't know uh, that I'd trade my dog in for the world.\nsentence 2: he would trade his dog in for the world",
+      "output": "contradiction"
+    },
+    {
+      "input": "sentence 1: Just when you think you 've got it straight, along comes the Fool with his pig's bladder and whops you on the nose. By the way, I'm no idiot. I could tell Gillian and Stuart weren't thrilled to see me at the airport.\nsentence 2: Gillian and Stuart weren't thrilled to see her at the airport",
+      "output": "entailment"
+    },
+    {
+      "input": "sentence 1: B: boy, he's a big one. A: he's pretty big. That's why it really surprises me, you know, that he hasn't come back, because, like I said, he's never gone away like this before, and, I would think, you know, I mean, he might could get hurt by a car or something. I don't know that he could really get killed that easily because he is so big.\nsentence 2: he could really get killed that easily",
+      "output": "contradiction"
+    },
+    {
+      "input": "sentence 1: B: Now see I. A: I'm intrigued by it, but I'm not sure I want to go see it yet. B: Yeah, I don't think I want to see that either.\nsentence 2: she wants to see that",
+      "output": "contradiction"
+    },
+    {
+      "input": "sentence 1: B: And, you know, the whole electronic classroom idea. I don't know if I I'm yeah, in favor of, yeah, A: I don't think that's going to work.\nsentence 2: that is going to work",
+      "output": "contradiction"
+    },
+    {
+      "input": "sentence 1: A: It's divided, yeah. B: Wow! A: It really is, so we've got our Cowboys here and, uh, I don't think anybody roots differently\nsentence 2: somebody roots differently",
+      "output": "contradiction"
+    }
+  ]
+}

@@ -1,0 +1,1609 @@
+{
+  "Definition": [
+    "Whether the \"first sentence\" and the \"second sentence\" have the same meaning? Choose one from the option: yes or no.\n"
+  ],
+  "Positive Examples": [],
+  "Negative Examples": [],
+  "Instances": [
+    {
+      "input": "first sentence: What is your review of the 2016 MacBook Pro?\nsecond sentence: Is the 2016 MacBook Pro with Touch Bar a worthy buy?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What are some interesting things to do when bored?\nsecond sentence: What is best do when you feel bored?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What is the salary of architects?\nsecond sentence: What would be the salary of an architect?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How do i get a blind date in any Indian major city?\nsecond sentence: Where can I join blind dating in New York City?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is better, Rolex solid end links or hollow end links?\nsecond sentence: How much does the cheapest Rolex watch cost?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Where can I buy a spiral notebook with thick paper?\nsecond sentence: Where can I find a utility spiral notebook with thick paper?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How do I simulate high frequency transformer in protous?\nsecond sentence: How to design a high frequency transformer?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How should I start and continue a conversation with my crush?\nsecond sentence: How can I approach my crush?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Is (space-) time quantized or continuous?\nsecond sentence: Do time and space become quantized at the planck scale?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What are the websites where I can learn VBA for creating macros for CATIA V-5 also suggest me some institutes?\nsecond sentence: Should I learn AutoCAD, CATIA with GD&T or CATIA, Creo with GD&T? Suggest me other combinations.I am a fresher.",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Where can I get a fake medical certificate from an orthopedic doctor in Coimbatore?\nsecond sentence: Where can I get a fake medical certificate from an ortho in delhi?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Which country has the most environment friendly waste disposal system? How does it work?\nsecond sentence: How do we dispose off-trade waste in Dubai?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is better regarding current syllabus of CUSAT; IT in 1st campus or CSE in 2nd campus?\nsecond sentence: How can judge take fresh cognizance in Indian courts based on new supplementary chargesheet?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are some ways to learn magic?\nsecond sentence: How can I learn magic?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Teacher's Day games?\nsecond sentence: What would life be like in the next millennia?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How much does it cost to buy a horse?\nsecond sentence: How much does it cost to own a race horse?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Is Mannacs786.com a browser hijacker?\nsecond sentence: Is Search.kuklorest.com a browser hijacker?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: When I'm on my period, I urinate blood clots. Why?\nsecond sentence: How much time does the blood in the body takes to clot after we die?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is a good alternative to Phone Power?\nsecond sentence: What is a good alternative to powered by?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How much does workday integration cost?\nsecond sentence: How much do Workday's services typically cost?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How do I become a great player in 8 ball pool?\nsecond sentence: Does the 8 ball pool hack work?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Why are there so many different types of codes and sequences used for the various aspects of computers and the internet?\nsecond sentence: What are the different types of bytes of a computer?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is the best way to learn hacking in short time?\nsecond sentence: What is the best free hacking websites?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Why is salt water taffy candy either imported or unknown outside the USA?\nsecond sentence: Why is Saltwater taffy candy imported in the Philippines?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What are the new features of iPhone 7?\nsecond sentence: What are some new features in iPhone 7?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: In Pokemon GO! Promotional video there are some arrows with numbers pointing where to find pokemons. Is that in the current game?\nsecond sentence: Is there any single point where 7 billion people of the world will agree upon?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is the difference between standard deviation and mean deviation application?\nsecond sentence: What is the standard deviation formula for the difference between two sample means?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are the best smatphones between 15k and 20k?\nsecond sentence: What is the best mobile between 10k to 15k range in India?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Which is the best phone to buy under rupees 14000?\nsecond sentence: Smartphones: What is the best phone to buy below 10k rupees?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is a brain aneurysm and why is it deadly?\nsecond sentence: Can a brain dead person be revived? How can you determine if someone is brain-dead?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How many ways are there to learn new things?\nsecond sentence: How can I learn new things?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are some unknown facts about Permanent roommates actress Nidhi Singh?\nsecond sentence: Who is Tiwari in TVF's Permanent Roommates?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are the major events that happened in 1997?\nsecond sentence: What are some major events that happened in 1995?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Should California impose water usage restrictions on agricultural usage?\nsecond sentence: \"Is \"\"elbow room\"\" a formal usage?\"",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are some tips on making it through the job interview process at Torchmark?\nsecond sentence: I can’t set up a Send Mail As address in Gmail for my non-Google email account?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is the best substitute for apple cider vinegar?\nsecond sentence: What are some good substitutes for cider vinegar?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What are some fundamental rights and duties which I must be aware of as a citizen of India?\nsecond sentence: What are fundamental duties of Constitution Of India?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Did Albert Speer unintentionally or deliberately advance Nazi deportations of Jews to death camps?\nsecond sentence: What was Adolf Hitler’s rationale for hating Jews?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What Pakistanis think about India's surgical strike on Pakistan?\nsecond sentence: What do you think of India’s surgical strikes that took place against terrorists in Pakistan?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How yes is the 'IDBI Bank rejected Mukesh Ambani's loan in 1980s & in 2011 he bought it' story?\nsecond sentence: How corrupt is Mukesh Ambani?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: In creation, where does science and religion meet?\nsecond sentence: Adult contemporary is what demographic?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Is asthma infectious?\nsecond sentence: Why isn't asthma contagious?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How does Groupon enforce 1-per-person limits?\nsecond sentence: How do I search Groupon?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is a good CMS based on PHP and jQuery, for creating a responsive discussion forum that supports desktop and mobile views?\nsecond sentence: Drupal (CMS): How best to create a full screen transitioning background using Views?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are economic activities? What are some examples?\nsecond sentence: What are economic activities? What are some examples of this?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How do I write an impressive statement of purpose for a job?\nsecond sentence: What can I write in my statement of purpose for law school?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Can a Rajya Sabha member stand for Lok Sabha elections?\nsecond sentence: How are Rajya Sabha members elected?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is Awdhesh Singh's views on caste based reservation system in India?\nsecond sentence: What is Mr Awdhesh Singh's opinion about Indian reservation system?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What is the Chinese remainder theorem?\nsecond sentence: What is the Chinese remainder theorem? Can anyone explain me what exactly it is?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What is the best age difference for a husband and a wife?\nsecond sentence: What is the difference in the ways a husband and a wife think?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: So if man has never been beyond the Van Allen radiation belt, how did the Apollo missions achieve the moon landings?\nsecond sentence: Has man ever crossed the van Allen radiation belt safely?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How do you know when it's time to leave your current company and move on?\nsecond sentence: When and how do you know it is the right time to leave your job as a Software Developer and start your own company?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How can I specifically improve my English?\nsecond sentence: What the best way to improve English?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How cold can the Gobi Desert get, and how do its average temperatures compare to the ones in the Gibson Desert?\nsecond sentence: How cold can the Gobi Desert get, and how do its average temperatures compare to the ones in the Karakum Desert?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How do I change my personality?\nsecond sentence: How do I change my personality to be good?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is name of the mudra where thumb and index finger tips touch each other while the middle and ring fingers twist together?\nsecond sentence: Do employees at ITC have a good work-life balance? Does this differ across positions and departments?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How does banning 500 and 1000 rupee notes help to control black money?\nsecond sentence: Will demonetization of Rs. 500 & 1000 currency notes curb/eliminate corruption, black money and terrorism in India?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Does hornaday make a ammunition for bolt action rifle only?\nsecond sentence: Sniper Rifles: For long range shooting with a bipod ONLY - is there an ideal barrel length?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Is Stamford Ct a good city for retirees?\nsecond sentence: What should be architect of web application where have to handle 10 millions of request in a day?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How are IIT professors paid?\nsecond sentence: What is the salary of an IIT faculty?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How can I tell when a guy thinks I'm pretty?\nsecond sentence: How can I respond to a guy that tells me he thinks I'm pretty?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are some interesting facts about ancient India?\nsecond sentence: What are some generally unknown facts about Ancient India?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How quickly can a cavity develop?\nsecond sentence: Is it okay to have 12 cavities?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is exactly wrong in Samsung Galaxy Note 7 battery causing it to explode?\nsecond sentence: What exactly has gone wrong with Samsung's Note 7 battery?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What is a good way to learn the violin?\nsecond sentence: How can I learn how to play violin?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Why are most airliners painted white?\nsecond sentence: Why are airplanes commonly painted white?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What should the voltage be going into voltage regulator on xtz 125 2004 model Yamaha?\nsecond sentence: Voltage regulator xtz125?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Which newsletter service providers can host (on his DNS) my domain name?\nsecond sentence: It and web hosting company available domain names.?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Can I lose weight by masturbating?\nsecond sentence: Can anyone give me tips for gym routine and food intake for gaining weight?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Where can I get best assistance in Sydney for any property purchasing?\nsecond sentence: Where can I get very friendly assistance in Sydney for buying or refinancing a property?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What are the most vital must-read books in understanding women, girl, approaching, get to know, date, dating, courting, & marriage?\nsecond sentence: What are your favorite books of all time? And why?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What do Brits think of Canada?\nsecond sentence: What do British people think of Canada?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What does Donald Trump's win mean for Indian students in USA?\nsecond sentence: What would be the scenario for Indian students after Donald trump becomes the President of US?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Is Eugene Lee Yang (from Buzzfeed) gay?\nsecond sentence: Does BuzzFeed earn money from making YouTube videos?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: The job of an electrical engineer at Hyundai motors India limited?\nsecond sentence: Which is best non technical government job?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is the difference between a war and an operation?\nsecond sentence: What is the difference between the operational and strategic level of war?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How do I start programming in Python?\nsecond sentence: What is the best way to start a program with Python?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Which one is better Linux OS? Ubuntu or Mint?\nsecond sentence: Why do you use Linux Mint?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Is it possible that Donald Trump has a mental problem?\nsecond sentence: Is Donald Trump mentally stable?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How long does it take to die from stress?\nsecond sentence: How long does it take for a fly to appear when a person dies?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is a transaction ID?\nsecond sentence: Does resetting an Apple ID also change the iCloud ID?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Why was there no proper ending for Joey in Friends?\nsecond sentence: What are some mistakes you noticed on Friends?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is your favorite sport?\nsecond sentence: What is your favorite sport and why do you like it so much?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What would happen if the moon fell to earth?\nsecond sentence: What would happen to a chain attaching the Moon to the Earth?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Why haven't I had a crush yet? I'm a girl, 14, and I just feel like I'm never going to like a boy (I'm pretty sure I like boys) because I never have.\nsecond sentence: I'm 40 years old haven't had a girlfriend in years. I'm rejected by almost every girl, feeling very low. What should I do?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How can you make fluffy scrambled eggs?\nsecond sentence: What can you put on scrambled eggs?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: I have been officially with my new bf less than a week, seeing each other for a couple of months. Why has has he suddenly gone distance with me?\nsecond sentence: Do defence personnel salute IAS/IPS officers?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Is Glenn Beck hot?\nsecond sentence: Who is Glenn Beck?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is it like to work for Coca Cola, Pepsico or Nestle?\nsecond sentence: What is it like to work at Coca Cola?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are some Yu-Gi-Oh! Apps?\nsecond sentence: When did Yu-Gi-Oh start?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are some tricks male porn stars have to last longer?\nsecond sentence: Are male porn stars creepy and sleazy?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Where can I buy warehouses?\nsecond sentence: Where can I buy warehouse?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Folks with Aspergers. Would you rather be home schooled or attend a small private school for middle & high school? Why?\nsecond sentence: Radioactive isotope half-life is 8 days, if at some time sample contains 10^14 nuclei, what is the time to make the residual becomes 10^6 nuceli?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Which is the best smartphone under 15K?\nsecond sentence: Mobile Phones: What is the best phone I can buy within a budget of 20000 in India?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How do spatial transformer networks work?\nsecond sentence: Explanation-Based Neural Network Learning seems like one way to get neural network to work with lack of data. Why is it not popular?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is it like flying from Bangkok to Manila and how are these touristic cities compared to Chennai?\nsecond sentence: What is it like flying from Bangkok to Manila and how are these touristic cities compared to Wuhan?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Which are the best Drug or Alcohol Rehab, Detox and Recovery Program Centers in the Fresno County California area?\nsecond sentence: Which are the best Drug or Alcohol Rehab, Detox and Recovery Program Centers in the Mono County California area?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are some dating sites that really work?\nsecond sentence: Does dating site really work?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What would be a strategy to write answers in a conventional paper in an engineering services exam?\nsecond sentence: How do l start preparing for UPSC from 1st year of engineering?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Does the Sinhalese(and Sri Lankan) people belong to Caucasian group?\nsecond sentence: Why do Bangladeshis and Sri Lankans look very similar?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is the difference between a ghost and a spirit?\nsecond sentence: What is the difference between ghosts and spirits?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How do you get rid of a pimple in your ear?\nsecond sentence: How do you get rid of a pimple on your earlobe?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How can you tell the difference between lice eggs and dandruff?\nsecond sentence: How can I tell the difference between dandruff and lice?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: When a guy say I love you to girl?\nsecond sentence: \"What does it mean when a guy says to another guy \"\"I love you\"\"?\"",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How can you enlarge your penis?\nsecond sentence: Can I permanently enlarge my penis?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What is something that should be taught in high school, but isn't?\nsecond sentence: What subject should be taught in high school that is currently being ignored?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What classes should I take at usc if I want to become a data scientist?\nsecond sentence: What classes should I take at UCLA if I want to become a data scientist?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are some ways to use Google My Maps Network Link?\nsecond sentence: What kind of database is using Google map?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is the PAN-AO code of Kalka Ji, New Delhi?\nsecond sentence: How do I know the AO code and AO type for a PAN card application?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How should I start IAS preparation after graduation?\nsecond sentence: How do I start preparing for IAS prelims?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Why do smokers not care about non smokers around them and smoke freely in public domain?\nsecond sentence: Why don't smokers think that smoking is a bad habit?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are some good two guitar songs?\nsecond sentence: What are some good guitar and piano duet songs?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are some things I can do to become more self-aware?\nsecond sentence: How can I become more self-aware?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What is the significance of the French Revolution?\nsecond sentence: What was the French Revolution?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Is GDP a good measure of economic growth? Why or why not?\nsecond sentence: Which is the most appropriate measure for the economic growth of a country and why?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are the advantages of spectral clustering over k-means clustering?\nsecond sentence: Unsupervised Learning: What is most scalable algorithm for K-Means clustering for large dataset?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Have you ever been caught watching porn by your parents?\nsecond sentence: Have you been caught watching porn?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Who are most corrupt Indian politicians?\nsecond sentence: How corrupt are Indian politicians?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How can I invest $100 into myself?\nsecond sentence: How can I invest in myself?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are the best questions asked ever?\nsecond sentence: Which are some best questions ever asked?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: I has hypertension, IBS can I go for surgery?\nsecond sentence: I started to bodybuilding and I know what to eat but not sure how much should I eat. How should I feed?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Will a Prega News pregnancy test show accurate results 7 days after having sex?\nsecond sentence: How accurate is the Pine-Sol pregnancy test?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is the spike thing on the back of a dozer used for?\nsecond sentence: What does this dream mean? I met my ex boyfriend and he told me he did wrong, apologized and asked me to get back together with him. He did all of the sweet things he used to do back then.",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How is Heaven described according the Bible?\nsecond sentence: What will heaven be like according to Christianity?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How much weight will I lose by not eating for a week?\nsecond sentence: How much weight do I lose by purging after every time I eat?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is the answer to 2+3*?\nsecond sentence: What is the answer to 2 1/2 (-3 3/4)?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: If NH4Cl dissolves in water, what is the final equation?\nsecond sentence: Why does Disprin dissolve so fast in water?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Why can't I study efficiently?\nsecond sentence: How can I study efficiently?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are some things new employees should know going into their first day at Biomed Realty Trust?\nsecond sentence: What are some things new employees should know going into their first day at Education Realty Trust?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Can anyone sleep with their eyes open?\nsecond sentence: Can you sleep with your eyes open?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Why are there seasonal patterns in corporate bond trading volume?\nsecond sentence: Have a news tip what should I do? Get a PR person? This could be be significant. There are legal issues with severe ramifications? I'm a bit concerned",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How much does the Macy's Thanksgiving Day parade cost?\nsecond sentence: How does one get tickets for close-up viewing for the Macy's Thanksgiving Day parade?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: \"Do people really \"\"enjoy\"\" their jobs?\"\nsecond sentence: Do people really enjoy work?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: \"Where does the expression \"\"good man the laaltain\"\" come from? And what does it mean?\"\nsecond sentence: \"What does the expression, \"\"Child is the Father of Man\"\" actually mean?\"",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: According to your opinion, Which is the best character in Naruto Shippuden and why?\nsecond sentence: Which character according to your opinion has the best story in Naruto Shippuden and why ?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are the benefits and drawbacks of basic income guarantee?\nsecond sentence: Did Nixon propose basic income or support basic income as a solution to inequality? If so, what was his idea of basic income?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is GST bill and how it is going to benefit middle class people?\nsecond sentence: What's the importance of GST bill in India?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Is fascism left wing or right wing?\nsecond sentence: Is fascism left or right wing?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Is SxSW worth visiting for an introvert developer?\nsecond sentence: What is the appeal of SXSW?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Is it possible to go invisible to certain Twitter followers without actually blocking them?\nsecond sentence: Does following someone on Twitter imply that I support them?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How can I figure out what I'm good at?\nsecond sentence: How do I find out what I am really good at?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What is the academic pressure and workload at Saint Leo University like?\nsecond sentence: What is the academic pressure and workload at the University of Dayton like?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Which instrument is easy to learn?\nsecond sentence: Which musical instrument is easy and can be learnt soon?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What is the best technology to switch over for a SharePoint developer?\nsecond sentence: What is the best technology to switch to for a SharePoint developer?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How do I see who's viewed my Instagram profile?\nsecond sentence: Can you see who views your Instagram stories?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Why were most Sufis Sunni, Hanafi or Shia?\nsecond sentence: Would it be advisable buying a second hand DSLR?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Can any state secede from United States?\nsecond sentence: Why is it impossible for a state to secede from the Union?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What are the top content writing services in India?\nsecond sentence: What are the best content writing companies in India?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What is working hard (not in terms of studying)?\nsecond sentence: What is working hard in terms of studying?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How did Indeed avoid litigation/blocking of its crawlers from competing sites?\nsecond sentence: If a site were to compete directly with Google, could Google block the site from its search?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How do you pronounce the Chinese name Li in Japanese or a name that is roughly similar?\nsecond sentence: How will I openmy own jewelley desihner bespoke shop?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Is Arvind Kejriwal the most honest person in India?\nsecond sentence: Is Arvind Kejriwal honest?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: If I had some lithium metal, how could I easily prove to my friends that it reacts with nitrogen, assuming they like talking about chemistry?\nsecond sentence: How does lithium metal react with water?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Can an LLP be a partner in another LLP?\nsecond sentence: What shares I can give in LLP?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What does a job in bpo means?\nsecond sentence: What is mean by inbound and outbound in Voice process in BPO sector?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: I’ve had bad experiences with Indian ladies. I prefer to marry someone of any other race.Have i become a bit racist? Am I protecting myself from hurt?\nsecond sentence: I have been in the US for the past three months. I have had bad experiences from fellow Indians than any American. What am I missing here?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are the best gaming laptops under INR 60000?\nsecond sentence: Which is the best gaming laptop in 60000 Rs?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How do I recover a lost Gmail password?\nsecond sentence: How do I recover a forgotten Gmail password?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Are you affectionate?\nsecond sentence: What are the most affectionate dogs?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is a computer network?\nsecond sentence: What is a computer?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: I want to reduce my tummy .what should I do?\nsecond sentence: How do I reduce my tummy fat?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: If both husband and wife in India are working and both of them have different health insurance policy from their companies, can they use both those policies to claim for maternity expense reimbursements by splitting it?\nsecond sentence: Why are there no good health insurance policies in India like they have in the US?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How can I change my Life?\nsecond sentence: How should I change my life entirely?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Is Hillary Clinton seriously ill?\nsecond sentence: Does Hillary Clinton have health issues we, as voters, should be concerned about?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How can I increase fps (frames per second) in Dota 2?\nsecond sentence: If human eye fps (frames per second) is 60 and we have something rotating at 60 rps (rounds per second), will the object rotating look stationary to the human eye?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is a diet supplement?\nsecond sentence: \"What is a \"\"healthy diet\"\"?\"",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: If Modi really wants to end black money, why can't he take an initiative of making his own party funds cashless?\nsecond sentence: Which is the famous society app in India?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Why do I get nausea after eating chocolate?\nsecond sentence: Why do we get headache after eating chocolate?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is the role of a teacher to there students?\nsecond sentence: What is the role of teacher?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How do I recover Gmail password without user knowing?\nsecond sentence: How do I recover my Gmail password when I don't remember my recovery mail ID?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Can a housewife get the same freedom and respect as much as a working woman gets (from her in-laws)?\nsecond sentence: A woman I love and respect loathes me. How do I get back her love and respect?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: \"How do you describe the \"\"American way of thinking\"\" and how do our cultural influences/varied upbringings define us as American in the way we think every day?\"\nsecond sentence: For people in other countries, how do you feel about the export of American culture?  What do you think of our pop culture?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is a perfect elastic demand?\nsecond sentence: What is perfectly elastic demand?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How does the ban on 500 and 1000 rupee notes helps to identify black money and corruption?\nsecond sentence: How exactly does banning Rs 500 and Rs 1000 notes curb the problem of black money?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: When light is absorbed by a solid where does it go?\nsecond sentence: When light gets absorbed into a material, where does the light go?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What are the roles and responsibilities of mechanical engineering in the construction of a refinery?\nsecond sentence: What is the role of mechanical engineers in construction companies?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How do I get admission in government schools of Delhi for 11th Arts if I am from other state?\nsecond sentence: How can I get admissions in a good school in 11th?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How powerful can a rooted android device be?\nsecond sentence: How does one force root an android device?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How do I write a high level (English) essay?\nsecond sentence: I have to write an essay about myself. How should I begin (and end) the essay?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is the difference between overweight & Obese?\nsecond sentence: What is the difference between obesity and being overweight?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How do Bangalore bus routes compare to Raipur's, and what authority oversees them?\nsecond sentence: How do Bangalore bus routes compare to Bhubaneswar's, and what authority oversees them?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: In an e-mail conversation, how do you apologize for not replying earlier, if it took you a long time to respond?\nsecond sentence: It's been 2 months,I feel guilty & unable to accept what what he feels about me. Should I sent my ex-boyfriend one more apologizing e-mail ?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Which country will have the world's largest GDP in 2050?\nsecond sentence: Will India be able to overtake china in GDP (PPP) by 2050?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How can you become Amish? What are some stories of people who have become Amish?\nsecond sentence: How can I become an Amish? What are pros and cons of becoming one?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Which picture can make you sad?\nsecond sentence: Which picture makes you feel sad?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What are the safety precautions on handling shotguns proposed by the NRA in California?\nsecond sentence: What are the safety precautions on handling shotguns proposed by the NRA in Pennsylvania?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What is oracle erp cloud?\nsecond sentence: What is oracle erp?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What should you do if your brakes stop working?\nsecond sentence: In simple words, how do the air brakes on trucks work?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: \"Was Mavericks return to \"\"qualified flight status\"\" in the movie \"\"Top Gun\"\" realistic, or should it have taken much longer?\"\nsecond sentence: Was Gnosticism separate from Christianity?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What permission is required to make the school bags?\nsecond sentence: What is the best bartending school in Toronto? What are the requirements to attend this school?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How do I score a good rank in olympiard?\nsecond sentence: What are the favourite blog websites?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are some good examples of web based project management software?\nsecond sentence: What are the best project management web applications?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Where can you hire the best PHP, ASP.NET, and iPhone apps developer at a low cost?\nsecond sentence: Where you can hire the best PHP, ASP .NET and mobile apps developer at low cost?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is the best book for constraint programming for Python users?\nsecond sentence: What is the best book for learning programming in python? I have some experience with C programming.",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What's the future of information technology?\nsecond sentence: What is the future of Information Technology?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Why do people hire career coaches?\nsecond sentence: Why would a person pay for a life coach?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Did Hitler really want to kill people that weren't blue eyed and blonde haired?\nsecond sentence: The Nazis wanted blond-haired, blue-eyed people. I have light hazel hair and medium brown eyes. Would I survive?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What was the best smartphone of 2016?\nsecond sentence: Which smartphone is best in 2016?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What were the major effects of the cambodia earthquake, and how do these effects compare to the Lima-Callao earthquake in 1746?\nsecond sentence: What were the major effects of the cambodia earthquake, and how do these effects compare to the Vailfivia earthquake in 1960?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How does a gas grill differ from an electric grill?\nsecond sentence: How can I become expert in social media analysis?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What caused the Spanish Civil War?\nsecond sentence: What was the Spanish Civil War? What caused it?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How can you determine the chemical formula for magnesium and copper sulfate?\nsecond sentence: How is the chemical formula for magnesium bicarbonate determined?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How do I get a girl that I like to be my girlfriend?\nsecond sentence: When should I ask a girl to be my girlfriend and how should I do it?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are the various ways through which one can earn money online?\nsecond sentence: How can I earn money online easily?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: \"What is a synonym of \"\"blowing a raspberry\"\"?\"\nsecond sentence: What is a synonym for each other?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Where do you get Skate 3 for PC?\nsecond sentence: How do you play Skate 3 on PC?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What is the most stupidest thing you have ever done in your life?\nsecond sentence: What is the most embarrassing thing you have ever done?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Which are some of the best places to visit?\nsecond sentence: What are the best places to visit?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Which is the best SEO ‪Company‬ in ‪Delhi‬?\nsecond sentence: Which is the best SEO Company in Delhi for Digital marketing?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What is the best place to work in Mumbai?\nsecond sentence: What are the best places to go out in Mumbai?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Registration for ICSE board exam 2018?\nsecond sentence: Will I have a better chance at trial if I wear a suit or a black sabbath t-shirt?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: For you what is the meaning of life?\nsecond sentence: \"What is the meaning of \"\"Life\"\"?\"",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How do I port forward Alcatel Link Zone MW40CJ?\nsecond sentence: Has any Muslim have read 'Heretic' by aayan harsi Ali?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How do you know if a guy is playing you?\nsecond sentence: How do you know when a guy is playing you?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How can I work with freelancer?\nsecond sentence: How can I get more work as a freelancer?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Why should America convert into the metric system?\nsecond sentence: What are the pros and cons of the United States switching to the metric system?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Why do Indian Muslims have Arabic names?\nsecond sentence: Why do Indian Muslims have Arabic names instead of names in Indian languages?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Are people with high IQ's good language learners?\nsecond sentence: Do people with high IQ's are good language learners?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are the job opportunities after getting a Master's degree in mechanical engineering in Germany?\nsecond sentence: What are career option and job opportunities for mechanical engineering (graduate) student in Germany?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What is the best way to prepare for ICSE board exams?\nsecond sentence: How should I study for ICSE class 10 board exams?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How do I prove that if [math]\\frac{b}{a} = \\frac{d}{a}[/math], then [math]b = d[/math]?\nsecond sentence: What is the craziest math or physics theorem you know?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: I am a self-taught coder and I have released an app I made to push my skills. How can I solicit feedback for my Android app on Quora?\nsecond sentence: I am addicted to WhatsApp, and I have no self-control while studying. Is there an app for temporarily locking apps on an iPhone?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are the most important modules in CRM?\nsecond sentence: What is the most important thing to look for in a commercial real estate CRM?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How do I check the balance of a Delhi metro card online?\nsecond sentence: How is the Delhi metro financed?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Does Donald Trump laugh?\nsecond sentence: Why does Donald Trump never laugh?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Would you say Beowulf was confident in his abilities when he fought Grendel?\nsecond sentence: How do I convert RGB image to CSV for CNN?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: \"What are some of the best \"\"You know you are in Kolkata when..\"\" statements?\"\nsecond sentence: \"What are some of the best \"\"you know you are in Lucknow when\"\" statements?\"",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is it that makes us living and not dead?\nsecond sentence: Which is better? Business Analytics or Business Intelligence?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is the hardest mathematical equation in the world?\nsecond sentence: What is the hardest math question in the whole wide world?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What will be the effects of demonitizing 500 and 1000 rupees notes in Indian economy?\nsecond sentence: What will be the effects after banning on 500 and 1000 rupee notes?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: \"What does \"\"distinctive number of shares\"\" mean?\"\nsecond sentence: If a company has to expand, then does it have to expand the number of shares, too?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is a meta tag generator?\nsecond sentence: What is a meta tag?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Measurements: What is 'GAJ' and its equivalent in Sq Ft.?\nsecond sentence: What are some examples of stunning interiors of 2000-2500 sq. ft. houses?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How many Tatkal tickets can be booked through the same IP address at a time?\nsecond sentence: What are Tatkal tickets?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are some of the best story on friendship?\nsecond sentence: Which is the best short story on friendship?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What is the cutoff for NSEJS 2015-2016?\nsecond sentence: What is the eligibility criteria of NSEJS FOR 2015-16?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are some of the good research papers for multilingual Information Retrieval?\nsecond sentence: How do I implement information retrieval on Dbpedia?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What shall I do to gain weight?\nsecond sentence: How do I gain weight fast, without expensive supplements?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Which Design would be best for my visiting card of my Khakhra business?\nsecond sentence: What it is like to date a sportswoman?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: My boyfriend and I have been dating for 10 months now. He has not said I love you yet. What are some reasons for this?\nsecond sentence: My boyfriend just broke up with his ex one month ago, they had dated for 1 year and a half. He told me he loves me right now and he's trying to forget about his ex, but he brings her up too often. His ex cheated on him 3 times, but she still wants to get back with him right now. What should I do?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is the most important among 5 senses?\nsecond sentence: Which of the five human senses is your most treasured sense: taste, sight, hearing, smell, touch?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: I had sex 5 days after my period, what are the chances of being pregnant?\nsecond sentence: Is it possible to get pregnant if I had sex 5 days before of my period?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Is there infinite energy in zero point energy or it is just a mathematical result with no physical existence?\nsecond sentence: Is zero point energy infinite in reality or just in a mathematical way?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: If blood is red, why are veins blue?\nsecond sentence: If blood is red, why do veins look blue?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: \"Is there a verb form of \"\"extinct\"\"?\"\nsecond sentence: What is the appropriate form of the verb?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How get can I rid of belly fat?\nsecond sentence: What are some workout plans to lose belly fat?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What are the positives and negatives of police discretion in law enforcement?\nsecond sentence: Do you think the police does a good job enforcing the law?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is the trick to maintaining long distance relationships?\nsecond sentence: Do long distance relationships ever work out?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What is karma? What are some real life examples?\nsecond sentence: What's the best real life karma you've ever seen/experienced?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Is galegroup.com reliable?\nsecond sentence: Is pharmacy2home.com reliable?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is the customer service number for PAYPAL Philippines?\nsecond sentence: What is the customer service number for PayPal?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How do I deactivate my fb account?\nsecond sentence: How can I deactivate my fb account?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Who was history's greatest military strategist?\nsecond sentence: What were the greatest cavalry forces in history?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What was life like in the Heian Period of Japan?\nsecond sentence: What was life like for women in Japan during the Shōwa period?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are some stereotypes of the different Australian states?\nsecond sentence: Do Australians stereotype other Australians according to what state they are from, like Tasmania, for instance? Are there rivalries between states?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Are Jews descended from the Israelites?\nsecond sentence: Is the modern Jewish people directly descended from the original Israelites?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How is the printing of new currency note like Rs 2000 going to help in curbing future black money market?\nsecond sentence: How would demonetizing 500 and 1000 rupee notes and introducing new 2000 rupee notes help curb black money and corruption?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How do I get Quora emailed daily?\nsecond sentence: How do I get Quora as email?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Consequences of Bhopal gas tragedy?\nsecond sentence: What is the current status of Bhopal gas tragedy?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What are the best online courses for digital marketing?\nsecond sentence: Which is the best platform to learn online and get knowledge + certification for Digital Marketing or every course in general?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: First 126 natural numbers are put side by side in order to create a large number N=1234..125126.what will be the remainder when N is divided by 625?\nsecond sentence: Can I get a good rank in IIT JEE if I start now?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Is there any bad effect for girl who love to do push up daily? And what is the right push up position for girl?\nsecond sentence: What is the best way to understand the AI ecosystem?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Where does buying and selling stock take place?\nsecond sentence: When does buying or selling stocks take place?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Who is Mr. Mayhem from Sons of Anarchy?\nsecond sentence: Why does Jackson wear white tennis shoes on Sons of Anarchy?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Are there any unbiased news sources?\nsecond sentence: What are the most objective news sources?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Is it possible to charge an iPhone with a watermelon?\nsecond sentence: Is it possible to over-charge an iPhone in the charger?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are some good cycling routes in and around Bangalore?\nsecond sentence: What are some of the best places/routes to cycle around Bangalore?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: FIFA 17 coins Generator Online is generating coins for FIFA 17 but only once. How can I bypass the restriction to generate coins multiple times for free?\nsecond sentence: Is there any tool to generate FIFA 17 coins quickly?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: \"What can classify someone as \"\"dumb\"\"?\"\nsecond sentence: Imagine someone of below average intelligence, would I say his greatest flaw is his intelligence or his dumbness?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are the obstacles that an IAS officer faces during his tenure, other than the frequent transfers?\nsecond sentence: Is an IAS always transferred within his/her state? After how many years are they transferred?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How should I improve my english communication skills?\nsecond sentence: How can we improve our English language skills?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How should I prepare for MBA entrance exam of 2017?\nsecond sentence: How do I prepare for MBA admission exam?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Can gay people fall in love with themselves?\nsecond sentence: Can gay people fall in love?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is the best site to watch english movies?\nsecond sentence: How do I watch English movies with English subtitles?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Why do I keep getting pimples filled with blood?\nsecond sentence: How can I avoid getting pimples filled with blood?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How much I can earn by auctioning my 20 Rupees note which ends with 786?\nsecond sentence: I have a 10 Rs. Indian Note of around 1960 signed by P.C. Bhattacharya. Where can I auction it? How much can I get? I live in Bhopal?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How can I make friends if I am an introvert?\nsecond sentence: How do I know if I am an introvert?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How do I gain weight in a healthy way?\nsecond sentence: How do I gain some healthy weight?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Arrays: How does selection sort work in C?\nsecond sentence: Wat was the effect of Socio-religious reform on the British government in India?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Which is best for hacking : Kali Linux or Ubuntu?\nsecond sentence: How can I dual boot my laptop with Ubuntu and Kali Linux?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: My mom doesn't like my girlfriend and is always talking disrespectfully about her. My girlfriend says I need to stand up for her. What should I do?\nsecond sentence: What if my girlfriend still talks to her ex?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What's the best OS for a laptop of an electronic music producer/DJ and why?\nsecond sentence: What was the transition like going from being a regular music producer to becoming a DJ?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Why do people like rap music?\nsecond sentence: Why do so many people like egotistical forms of rap music?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How can you explain in a simple way string theory?\nsecond sentence: What is the string theory? Explain it like I'm five, please.",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Do soulmates exist? How do you know you have met one?\nsecond sentence: What should one do if he is found betraying but is not the one?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: \"Which sentence is correct: \"\"It was found\"\" or \"\"It was founded\"\"?\"\nsecond sentence: \"In HPSG, how do GAPs & STOP-GAPs work in sentences containing LDDs eg: \"\"That problem, the teachers say they identified and found to be hard to solve\"\"?\"",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Why do people socialize at the bar?\nsecond sentence: How do you meet new people besides going to clubs or bars?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Can I claim HRA during ITR Filing?\nsecond sentence: Where can I claim HRA exemption during ITR filing?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Do you lie ok?\nsecond sentence: Is it ok to lie?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How can I lose weight loss?\nsecond sentence: How can I slowly lose weight?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: If I start my own startup and I want to select some employees for my startup. Then which things should I keep in mind to select best candidates?\nsecond sentence: I want to include shopping in my startup and get a revenue share as well as direct purchase links to products. In order to have the largest selection and lowest prices, what api and model should I use?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How do the admission officers know if a student lies on his/her college admission or not?\nsecond sentence: How do admission officers know if a student is lying on a college application, or not?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What are some of the uses of titanium?\nsecond sentence: What are some of the uses for titanium?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How hard it is to get selected at  the ranji trophy level?\nsecond sentence: What is the selection process in cricket to be a part of the Ranji team?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are some things new employees should know going into their first day at Horizon Bank?\nsecond sentence: What are some things new employees should know going into their first day at Associated Bank?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What do you think of selfies?\nsecond sentence: What do you think about selfies?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Which is a suitable inpatient drug and alcohol rehab center in Towns County GA?\nsecond sentence: What is a suitable inpatient drug and alcohol rehab center in Hall County GA?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Why am I not afraid of dying? Is that bad?\nsecond sentence: Why am I afraid of dying this way?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are good workouts to lose belly fat?\nsecond sentence: How we lose belly fat india?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: I haven't had a poo in 3 days ive got really bad pain going though my ribs wat is it?\nsecond sentence: I have really bad pain in my calf?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How can I become extremely successful like Mark Zuckerberg in my early 20s or 30s?\nsecond sentence: I am in my early 20s. I can't deal with the dilemma that video games are super useless. Studying/working is dull. How do I overcome this?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is the funniest joke you ever heard?\nsecond sentence: What are the funniest jokes / stories you ever heard?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What is the best training institute for CCNA routing and switching course in Bangalore?\nsecond sentence: Which is the best institute for CCNA training in Bangalore? Why?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Is it possible that Trump is actually broke?\nsecond sentence: Is there any evidence that Donald Trump is actually broke?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Who are the best modern day philosophers?\nsecond sentence: How smart would Greek philosophers be against educated modern day people?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Pedagogy: What are the differences between the educational methods of Confucius and Socrates?\nsecond sentence: What is the difference between didactics and pedagogy? How do the two compare?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What do you think is better, franchising a convenient store or opening a new one and make your own name?\nsecond sentence: What do you do when you have a job already and have one year left of your college and want to make yourself better in you field and enjoy to the fullest and learn new things?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Is Roambi a big data app startup? What is the technology behind it?\nsecond sentence: What are big data technologies by Microsoft?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How can you ask question to follower in Quora?\nsecond sentence: Quora: How do you post a question on Quora?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are the risks from a broken instrument remaining inside a root canal?\nsecond sentence: What goes into the cost of a root canal?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Who will win Punjab assembly election 2017?\nsecond sentence: Who is likely to win the forthcoming Punjab elections?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How does butter cause acne?\nsecond sentence: Does sugar cause acne?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: In what ways can I grow taller?\nsecond sentence: I'm 16 and 5'2.5. How can I ACTIVELY grow taller?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What is the basic reason for gravitational force?\nsecond sentence: What is the reason behind Gravitational Force?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Why is it that a substance with melting point below room temperature and boilng point above room temperature called a liquid?\nsecond sentence: Is it normal to not like room temperature?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What do american spirit cigarettes have in them?\nsecond sentence: How much nicotine is in American Spirit cigarettes?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are some jobs that will be in high demand in the next 10 years or so in the SAARC region?\nsecond sentence: Which is more humiliating, a striker tackling a defender or a defender dribbling a striker?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How bad is academic dishonesty (cheating) in high school?\nsecond sentence: I go to a bad high school. How can I go to a good university?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is dynamic?\nsecond sentence: What is Dynamic in Java?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: If you ask a prostitute to make a porn video, is the sex then legal? Is this a valid loophole?\nsecond sentence: Are the short sex clips on porn sites from couples a part of the leaked videos? Or they just make it with each other's consent for money?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: If you've got cold sores, when's the soonest you can kiss someone?\nsecond sentence: Is there a way of getting rid of cold sores for good?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What job profiles in SSC-CGL provide enough time to prepare for civil services?\nsecond sentence: What should be the job preference in SSC CGL 2016, if I want to prepare for civil services?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are your experiences with Spirit Airlines?\nsecond sentence: What is it like to fly on Spirit Airlines?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How do I delete a Snapchat Memory that I have sent?\nsecond sentence: On Snapchat, if I remove someone as a friend, can they still see the last message I sent them?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: \"What does it mean if a concert is listed as a \"\"DJ\"\" set?\"\nsecond sentence: How do I get on the set of NPR's tiny desk concert?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Why are you reading a Wikipedia article?\nsecond sentence: What are the most read Wikipedia articles?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Setting aside religious teachings, what do you consider as possible evidence for life after death?\nsecond sentence: Is there any tangible evidence for life after death?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: If you were on death row, what would you request for your last meal?\nsecond sentence: If you were on death row what would be your last meal?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Why is the American presidential election campaign so long?\nsecond sentence: Why does the US presidential election campaign takes so long?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What is it like to be a Syrian refugee?\nsecond sentence: What is it like to be a refugee?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What's the farthest star we can see with the naked eye?\nsecond sentence: What is the farthest object from earth visible with the naked eye?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: If universe is expanding without a limit and dark and vacuum energy are created as it expands?\nsecond sentence: If dark energy is being created with expansion can infinite of it be created?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Does the 2.5 hard drive work on a PS3 for gameplay?\nsecond sentence: \"Does a 2,5\"\" SATA hard drive work on a PS3 for gameplay storage?\"",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How do I study geography in UPSC?\nsecond sentence: How should I study geography for UPSC examination?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How should I start learning Python?\nsecond sentence: How should I start learning Python for Data Science?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Which is a better place to live: Australia or the USA?\nsecond sentence: Which is a better place to live, Australia or the USA?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What do push-pull factors mean? What are some examples?\nsecond sentence: What do push-pull factors mean?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Difference between turnover and revenue?\nsecond sentence: Hi guys I have a question…I am an IT professional and I have a plan for doing MBA…now tell me which MBA çourse will suite me?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are collections?\nsecond sentence: What are collectibles?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Which is the longest organ in human body?\nsecond sentence: Are there any organs in the human body that can be regrown completely?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What score do you need to pass the CFA Level 1?\nsecond sentence: What are the available job opportunities after passing CFA Level 1?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Why are there still people who believe the world is flat?\nsecond sentence: I know some people that STILL believe the earth is flat. Why?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Should I drop out of high school?\nsecond sentence: Should I drop out of middle school?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are the components required to build a mobile jammer? Request\nsecond sentence: What are the components required to build a mobile jammer?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How safe is it to browse the dark web?\nsecond sentence: Is it safe to browse the dark web?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How should I write a quality academic essay?\nsecond sentence: What are the best ways to write an academic essay?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are some tips on making it through the job interview process at Energizer?\nsecond sentence: What are some tips on making it through the job interview process at Microsoft?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Are there any historical examples of a Furry phenomena or culture that predate the 1960s?\nsecond sentence: Why is the 1960s considered a cultural decade?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is linear integrated circuits?\nsecond sentence: What are linear integrated circuits? What purpose do they serve?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How can I self-learn Adobe Premiere Pro + After Effects to become an editor as a film fan?\nsecond sentence: How are plugins for After Effects and Premiere Pro made?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Why are people so close minded?\nsecond sentence: Why are people closed minded?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Why do so many people on Quora ask stupid questions they could find answers to if they spent less than 5 minutes on a search engines?\nsecond sentence: Why do some people ask questions on Quora that could be asked directly to a search engine ?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What is the use of Swayam satellite made by students of College of Engineering, Pune (COEP) ?\nsecond sentence: How is life at College of Engineering, Pune?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How does the ban on 500/1000 denominations affect various domains of the Indian economy?\nsecond sentence: How it will the latest change in the denominations of Rs. 500 and 1000 affect the economy?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What makes Joaquin Phoenix a good actor?\nsecond sentence: Is Joaquin Phoenix the greatest actor of this generation?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How should canned black beans be cooked?\nsecond sentence: Can you compress dark matter?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are some examples of atomic energy?\nsecond sentence: How do you atomize energy? What are some examples?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are some mind blowing Scooters gadgets that most people don't know?\nsecond sentence: What are some mind-blowing car gadgets that most people don't know about?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How much does it cost to build a robot?\nsecond sentence: How much would it cost to build a robot?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What is 6/6 myopia vision?\nsecond sentence: What is 6/6 vision?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What universities does Mid-America Apartment Communities recruit new grads from? What majors are they looking for?\nsecond sentence: What universities does Sun Communities recruit new grads from? What majors are they looking for?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are the objectives of environmental awareness?\nsecond sentence: What is environmental possiblism?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Why is this world so cruel?\nsecond sentence: Why is the world so cruel sometimes?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Which state in Japan speaks pure Hindi?\nsecond sentence: Which state in Pakistan speaks pure Hindi?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How is Indian Government absolutely sure that Pakistan is behind the Uri attacks?\nsecond sentence: What evidence is there of Pakistan being behind the Uri attacks?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Should Bangladesh have diplomatic ties with Israel?\nsecond sentence: Does Pakistan and Israel have diplomatic ties?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How can you get bored in nature?\nsecond sentence: How dangerous is a leaking bone marrow in a child?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Why is sashimi healthy?\nsecond sentence: Which sashimi is the healthiest?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How was your 2016?\nsecond sentence: How's your 2016?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What happen actually after we die? Where does our conciousness go?\nsecond sentence: What will happen after I die?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Where can I find an online etymology for learning Tamil?\nsecond sentence: Where can I learn Tamil for free in Delhi?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Who will win in Las Palmas VS RCD Espanyol Spanish La Liga?\nsecond sentence: Who will win in RCD Espanyol VS Malaga Spanish La Liga?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Why do gums get black?\nsecond sentence: How do you get gum out of hair?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Is it better to invest in rental properties or dividend stocks?\nsecond sentence: What is a good way to evaluate an investment rental property if you're paying all cash?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Why is manaphy whining?\nsecond sentence: Why is Manaphy complaining?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What is the reason behind playing national anthem before a movie in a theater?\nsecond sentence: Why national anthem is sung in the theater before any Bollywood movie?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What are some good industry growth sectors in Australia?\nsecond sentence: What are some good growth industries in Australia?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Anybody wants know to know how you can make an extra $1000 a month?\nsecond sentence: How can I make an extra $1000 a month?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Can a Venus flytrap eat too many bugs?\nsecond sentence: When does the Venus flytrap open back up?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What time does Obama wake up every morning?\nsecond sentence: What time does President Obama wake up every morning before going to work?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What are some tips for training for a half marathon?\nsecond sentence: What are some tips on training for a half marathon?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What is the fastest way to clean your lungs?\nsecond sentence: How can I clean cigarette smoke tar from lungs?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Why do we lose the ability to trust people after a breakup?\nsecond sentence: Why do people have so much trust in their relationship partner to begin with, that they would lose a lot of trust because of a breakup?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What did Dhoni step down as ODI and T20 captain so quietly?\nsecond sentence: Why did MS Dhoni quit ODI and T20 captaincy but will still play?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: What is the best first car?\nsecond sentence: What is the best car for a teenager?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: When is Ballon d'or 2017?\nsecond sentence: Who will win the Ballon d'Or in 2017?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Does someone knows any details about woman position in Russia in mid-1860? (Comparation to Crime and punishment)?\nsecond sentence: Does someone know any details about woman position in Russia in mid-1860? (Comparation to Crime and Punishment)?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Were Helmut Schmidt's facial proportions indicative of a man of low testosterone or high testosterone?\nsecond sentence: Were Stalin's facial proportions indicative of a man of low testosterone or high testosterone?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is the meaning of torque and power in a car in layman terms?\nsecond sentence: What does Displacement, Max Power and Torque mean in a car? What are their significance?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Which parts of the human body will remain alive and for how much time after death?\nsecond sentence: Can tails be a part of human body once again?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How will we come to know that we are in love?\nsecond sentence: How do you know if you're in love?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are some bucket list ideas?\nsecond sentence: What's on millionaires’ bucket list?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: How secured is the new 2000 and 500 currency notes?\nsecond sentence: What is the new technology behind new 2000 rupee note?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: How do they remove cysts off your breast?\nsecond sentence: How do you remove scabs on your breast?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: Will butterflies be extinct?\nsecond sentence: Will language ever go extinct?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What would you do if someone cheats on you?\nsecond sentence: What if somebody cheats on you?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: When and how did you start smoking cigarette?\nsecond sentence: Why did you start smoking?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What are good monitors for a Macbook Pro with Retina Display?\nsecond sentence: What is the best dual monitor setup for my MacBook Pro with Retina Display?",
+      "output": "yes"
+    },
+    {
+      "input": "first sentence: Do Lego blocks boost your IQ?\nsecond sentence: What is considered a good IQ?",
+      "output": "no"
+    },
+    {
+      "input": "first sentence: What is the difference between U and U/A certified films?\nsecond sentence: What is the difference between watching film in the cinema or at home?",
+      "output": "no"
+    }
+  ]
+}

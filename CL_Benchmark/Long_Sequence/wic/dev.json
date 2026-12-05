@@ -1,0 +1,1609 @@
+{
+  "Definition": [
+    "Given a word and two sentences, whether the word is used with the same sense in both sentence?\n"
+  ],
+  "Positive Examples": [],
+  "Negative Examples": [],
+  "Instances": [
+    {
+      "input": "word: business\nGovernment and business could not agree.\nComputers are now widely used in business.",
+      "output": "False"
+    },
+    {
+      "input": "word: give\nGive thought to.\nI gave two sons to the war.",
+      "output": "False"
+    },
+    {
+      "input": "word: run\nRun amok.\nHe is running the Marathon this year.",
+      "output": "False"
+    },
+    {
+      "input": "word: hall\nThe drinking fountain was out in the hall.\nThe elevators were at the end of the hall.",
+      "output": "True"
+    },
+    {
+      "input": "word: key\nThe key to solving this problem is persistence.\nThe key to development is economic integration.",
+      "output": "True"
+    },
+    {
+      "input": "word: consider\nConsider the possibility of moving.\nPlease consider your family.",
+      "output": "False"
+    },
+    {
+      "input": "word: floor\nThe pit floor showed where a ring of post holes had been.\nMany sunken ships rest on the ocean floor.",
+      "output": "True"
+    },
+    {
+      "input": "word: spring\nHe will hold office until the spring of next year.\nThe emerging buds were a sure sign of spring.",
+      "output": "True"
+    },
+    {
+      "input": "word: control\nControl the budget.\nControl an account.",
+      "output": "False"
+    },
+    {
+      "input": "word: return\nThe return of spring.\nThe average return was about 5%.",
+      "output": "False"
+    },
+    {
+      "input": "word: trojan\nThe contents of a trojan can be a virus or a worm.\nWhen he downloaded the free game it turned out to be a trojan.",
+      "output": "True"
+    },
+    {
+      "input": "word: transform\nThe alchemists sought to transform lead into gold.\nShe transformed the clay into a beautiful sculpture.",
+      "output": "True"
+    },
+    {
+      "input": "word: pass\nThe plane turned to make a second pass.\nThe media representatives had special passes.",
+      "output": "False"
+    },
+    {
+      "input": "word: carry\nTo carry well, i.e. to hold the head high, with arching neck.\nHe carried himself upright.",
+      "output": "True"
+    },
+    {
+      "input": "word: point\nLife has lost its point.\nHe broke the point of his pencil.",
+      "output": "False"
+    },
+    {
+      "input": "word: party\nShe joined the party after dinner.\nWe're expecting a large party from the London office.",
+      "output": "True"
+    },
+    {
+      "input": "word: be\nI shall be writing to you soon.\nThe postman has been today, but my tickets have still not yet come.",
+      "output": "True"
+    },
+    {
+      "input": "word: follow\nWe must follow closely the economic development is Cuba.\nA terrible tsunami followed the earthquake.",
+      "output": "False"
+    },
+    {
+      "input": "word: turn\nTurn on the spot.\nThe wheels are turning.",
+      "output": "True"
+    },
+    {
+      "input": "word: skeleton\nThe battalion was a mere skeleton of its former self.\nThe bare skeleton of a novel.",
+      "output": "True"
+    },
+    {
+      "input": "word: word\nI give you my word that I will be there on time.\nHe gave his word.",
+      "output": "True"
+    },
+    {
+      "input": "word: locate\nOur sense of sight enables us to locate objects in space.\nLocate the boundaries of the property.",
+      "output": "True"
+    },
+    {
+      "input": "word: rubric\n* That would fall under the rubric of things we can ignore for now.\nIt is usually discussed under the rubric of 'functional obesity'.",
+      "output": "True"
+    },
+    {
+      "input": "word: line\nA dedicated line.\nThe letter consisted of three short lines.",
+      "output": "False"
+    },
+    {
+      "input": "word: restraint\nDogs should be kept under restraint.\nLegal restraints.",
+      "output": "False"
+    },
+    {
+      "input": "word: session\nA training session.\n\"Are we having a recording session?\" \"Yes. We've even got some session musicians to provide some brass.\".",
+      "output": "True"
+    },
+    {
+      "input": "word: withholding\nThere were allegations of the withholding of evidence.\nI resented his withholding permission.",
+      "output": "True"
+    },
+    {
+      "input": "word: acknowledge\n* I acknowledge my transgressions. -- Psalm 51:3.\nShe acknowledged that she might have forgotten.",
+      "output": "True"
+    },
+    {
+      "input": "word: call\nWe could always call on a friend.\nCall roll.",
+      "output": "False"
+    },
+    {
+      "input": "word: head\nUnder the head of minor Roman poets.\nThey shot 20 head of quail.",
+      "output": "False"
+    },
+    {
+      "input": "word: mean\nI mean no harm.\nThe sky is red this morning -- does that mean we're in for a storm?",
+      "output": "False"
+    },
+    {
+      "input": "word: excuse\nHe's a sorry excuse of a doctor.\nHe had to get his mother to write an excuse for him.",
+      "output": "False"
+    },
+    {
+      "input": "word: mean\nI mean no harm.\nI meant to take the car in for a smog check, but it slipped my mind.",
+      "output": "True"
+    },
+    {
+      "input": "word: locus\nThe locus of points equidistant from a given point is a circle.\nA circle is the locus of points from which the distance to the center is a given value, the radius.",
+      "output": "True"
+    },
+    {
+      "input": "word: land\nHe built the house on land leased from the city.\nAn industrialized land.",
+      "output": "False"
+    },
+    {
+      "input": "word: stuff\nWhat is all that stuff on your bedroom floor?\nHe didn't want his pockets to bulge so he was walking around with all his stuff in his hands.",
+      "output": "True"
+    },
+    {
+      "input": "word: address\nHe failed in his manner of address to the captain.\nA man of pleasing or insinuating address.",
+      "output": "True"
+    },
+    {
+      "input": "word: point\nPoint a gun.\nPoint the letter.",
+      "output": "False"
+    },
+    {
+      "input": "word: multiply\nHe managed to multiply his profits.\nHe had been multiplying, but it occurred to him he needed to resolve the exponents, first.",
+      "output": "True"
+    },
+    {
+      "input": "word: earth\nEarth the circuit.\nThat noise is because the amplifier is not properly earthed.",
+      "output": "True"
+    },
+    {
+      "input": "word: drive\nDrive the forest.\nWe drove the car to the garage.",
+      "output": "False"
+    },
+    {
+      "input": "word: life\nThe oceans are teeming with life.\nSocial life.",
+      "output": "False"
+    },
+    {
+      "input": "word: push\n'Now push hard,' said the doctor to the woman.\nHe pushed her to finish her doctorate.",
+      "output": "False"
+    },
+    {
+      "input": "word: throat\nThe throat of a chimney.\nThe throat of the vase.",
+      "output": "True"
+    },
+    {
+      "input": "word: hit\nWe were hit by really bad weather.\nThe temperature could hit 110 F tomorrow.",
+      "output": "False"
+    },
+    {
+      "input": "word: focus\nPlease focus the image.\nYou'll need to focus the microscope carefully in order to capture the full detail of this surface.",
+      "output": "True"
+    },
+    {
+      "input": "word: pay\nPay attention.\nHe paid me 5000 pounds for the car.",
+      "output": "False"
+    },
+    {
+      "input": "word: action\nThe Union action of emancipating Southern slaves.\nRecent federal action undermined the segregationist position.",
+      "output": "True"
+    },
+    {
+      "input": "word: check\nCheck into the rumor.\nHe checked my kings.",
+      "output": "False"
+    },
+    {
+      "input": "word: pay\nPay up, please!\nIt pays to go through the trouble.",
+      "output": "False"
+    },
+    {
+      "input": "word: drink\nDrink was his downfall.\nI asked for a hot drink.",
+      "output": "False"
+    },
+    {
+      "input": "word: rest\nThe boulder came to rest just behind the house after rolling down the mountain.\nA body will continue in a state of rest until acted upon.",
+      "output": "True"
+    },
+    {
+      "input": "word: see\nYou'll see a lot of cheating in this school.\nThe 1960's saw the rebellion of the younger generation against established traditions.",
+      "output": "True"
+    },
+    {
+      "input": "word: buy\nI'm not going to buy your stupid excuses anymore!\nI can't buy this story.",
+      "output": "True"
+    },
+    {
+      "input": "word: verify\nVerify a claim.\nPlease verify that the doors are closed.",
+      "output": "True"
+    },
+    {
+      "input": "word: acknowledgment\nShe must have seen him but she gave no sign of acknowledgment.\nThe preface contained an acknowledgment of those who had helped her.",
+      "output": "True"
+    },
+    {
+      "input": "word: see\nHow nice to see you again!\nThey're blind to the damage they do, but someday they'll see.",
+      "output": "True"
+    },
+    {
+      "input": "word: insulate\nCeramic can be used to insulate power lines.\nWe had his bedroom insulated before winter came.",
+      "output": "True"
+    },
+    {
+      "input": "word: clear\nClear the water before it can be drunk.\nClear the patrons from the theater after the bomb threat.",
+      "output": "False"
+    },
+    {
+      "input": "word: deal\nA deal of trouble.\nHe rose to prominence through a series of shady deals.",
+      "output": "False"
+    },
+    {
+      "input": "word: receive\nReceive the incoming radio signals.\nThe community warmly received the refugees.",
+      "output": "False"
+    },
+    {
+      "input": "word: raise\nRaise my salary.\nRaise a sad cry.",
+      "output": "False"
+    },
+    {
+      "input": "word: cut\nCut recording tape.\nCut from one scene to another.",
+      "output": "False"
+    },
+    {
+      "input": "word: take\nTake a risk.\nI'll take that plate off the table.",
+      "output": "False"
+    },
+    {
+      "input": "word: furniture\nThe woman does not even have one stick of furniture moved in yet.\nThere was only one piece of furniture in the room.",
+      "output": "True"
+    },
+    {
+      "input": "word: devotion\nThe devotion of his time and wealth to science.\nTheir devotion to each other was beautiful.",
+      "output": "False"
+    },
+    {
+      "input": "word: floor\nThe floor of the pelvis.\nHe is a floor trader.",
+      "output": "False"
+    },
+    {
+      "input": "word: fiddle\nThe reporter fiddle with the facts.\nWe found out that she had been fiddling for years.",
+      "output": "False"
+    },
+    {
+      "input": "word: rub\nRub my hands.\nThe cat rubbed itself against my leg.",
+      "output": "True"
+    },
+    {
+      "input": "word: stage\nIt set the stage for peaceful negotiations.\nHe clambered up onto the stage and got the actors to help him into the box.",
+      "output": "False"
+    },
+    {
+      "input": "word: burn\nBurn garbage.\nThe car burns only Diesel oil.",
+      "output": "True"
+    },
+    {
+      "input": "word: break\nIf the vase falls to the floor, it might break.\nHe broke the glass plate.",
+      "output": "True"
+    },
+    {
+      "input": "word: keep\nKeep notes.\nKeep a diary.",
+      "output": "True"
+    },
+    {
+      "input": "word: militate\nTo militate against the possibility of his election.\nTo militate in favor of a particular result.",
+      "output": "True"
+    },
+    {
+      "input": "word: set\nSet a broken bone.\nThe moon sets at eight o'clock tonight.",
+      "output": "False"
+    },
+    {
+      "input": "word: notice\nAn obituary notice.\nYou didn't give me enough notice.",
+      "output": "True"
+    },
+    {
+      "input": "word: tolerate\nI like the way he plays the guitar, but I can't tolerate his voice when he sings.\nHe learned to tolerate the heat.",
+      "output": "True"
+    },
+    {
+      "input": "word: give\nGive the orders.\nGive him my best regards.",
+      "output": "True"
+    },
+    {
+      "input": "word: block\nBlock the graphs so one can see the results clearly.\nBlock a plate for printing.",
+      "output": "False"
+    },
+    {
+      "input": "word: stress\n\"He presided over the economy during the period of the greatest stress and danger\" -- R.J.Samuelson.\nShe endured the stresses and strains of life.",
+      "output": "True"
+    },
+    {
+      "input": "word: path\nThe hurricane demolished houses in its path.\nGenius usually follows a revolutionary path.",
+      "output": "False"
+    },
+    {
+      "input": "word: block\nThe offensive linemen tried to block the blitz.\nHe blocked the basketball player's shot.",
+      "output": "True"
+    },
+    {
+      "input": "word: past\nA book about a time machine that can transport people back into the past.\nForget the past.",
+      "output": "True"
+    },
+    {
+      "input": "word: roughcast\nRoughcast a wall.\nTo roughcast a wall or building.",
+      "output": "True"
+    },
+    {
+      "input": "word: call\nWe could always call on a friend.\nHe called me a bastard.",
+      "output": "False"
+    },
+    {
+      "input": "word: act\nThe governor should act on the new energy bill.\nThink before you act.",
+      "output": "True"
+    },
+    {
+      "input": "word: fill\nFill a container.\nThe liquid fills the container.",
+      "output": "False"
+    },
+    {
+      "input": "word: drive\nDrive the forest.\nShe drove me to school every day.",
+      "output": "False"
+    },
+    {
+      "input": "word: luck\nGilbert had some bad luck yesterday -- he got pick-pocketed and lost fifty dollars.\nI couldn't believe my luck when I found a fifty dollar bill on the street.",
+      "output": "True"
+    },
+    {
+      "input": "word: call\nHe heard the phone ringing but didn't want to take the call.\nI received several phone calls today.",
+      "output": "True"
+    },
+    {
+      "input": "word: arrangement\nThe arrangement of the furniture.\nA flower arrangement.",
+      "output": "False"
+    },
+    {
+      "input": "word: heart\nIn your heart you know it is true.\nYou haven't got the heart for baseball.",
+      "output": "False"
+    },
+    {
+      "input": "word: exhaust\nExhaust one's savings.\nThis kind of work exhausts me.",
+      "output": "False"
+    },
+    {
+      "input": "word: cry\nThat sad movie always makes me cry.\nShe cried bitterly when she heard the news of his death.",
+      "output": "True"
+    },
+    {
+      "input": "word: unit\nThe dollar is the United States unit of currency.\nThe word is a basic linguistic unit.",
+      "output": "False"
+    },
+    {
+      "input": "word: smoke\nIt was just smoke and mirrors.\nHe showed batters nothing but smoke.",
+      "output": "False"
+    },
+    {
+      "input": "word: process\nProcess a loan.\nProcess the applicants.",
+      "output": "True"
+    },
+    {
+      "input": "word: be\nI shall be writing to you soon.\nThere were two hundred people at his funeral.",
+      "output": "True"
+    },
+    {
+      "input": "word: history\nA history of France.\nA critical time in the school's history.",
+      "output": "False"
+    },
+    {
+      "input": "word: floor\nMany sunken ships rest on the ocean floor.\nThe floor of the pelvis.",
+      "output": "True"
+    },
+    {
+      "input": "word: corruption\nCorruption of a minor.\nThe luxury and corruption among the upper classes.",
+      "output": "False"
+    },
+    {
+      "input": "word: side\nIt brought out his better side.\nThe Confederate side was prepared to attack.",
+      "output": "False"
+    },
+    {
+      "input": "word: detach\nDetach a regiment.\nHis retina detached and he had to be rushed into surgery.",
+      "output": "False"
+    },
+    {
+      "input": "word: strike\nThe opponent refused to strike.\nThe boxer struck the attacker dead.",
+      "output": "True"
+    },
+    {
+      "input": "word: war\nThe war against crime.\nThe war on poverty.",
+      "output": "True"
+    },
+    {
+      "input": "word: brim\nBrim a cup to good fellowship.\nThe room brimmed with people.",
+      "output": "False"
+    },
+    {
+      "input": "word: set\nSet these words in italics.\nSet the house afire.",
+      "output": "False"
+    },
+    {
+      "input": "word: distress\nA ship in distress.\nShe was the classic maiden in distress.",
+      "output": "True"
+    },
+    {
+      "input": "word: advance\nCan you advance me some money?\nTo advance one's interests.",
+      "output": "False"
+    },
+    {
+      "input": "word: case\nThe accusative case canonically indicates a direct object.\nA case of the jitters.",
+      "output": "False"
+    },
+    {
+      "input": "word: season\nShe always looked forward to the avocado season.\nHe celebrated his 10th season with the ballet company.",
+      "output": "True"
+    },
+    {
+      "input": "word: gather\nLet's gather in the dining room.\nGather some stones.",
+      "output": "False"
+    },
+    {
+      "input": "word: break\nBreak a circuit.\nBreak a promise.",
+      "output": "False"
+    },
+    {
+      "input": "word: make\nWhat do you make of his remarks?\nHow much do you make a month in your new job?",
+      "output": "False"
+    },
+    {
+      "input": "word: question\nThe question of seniority will be discussed at the meeting.\nThere was a question of which material to use.",
+      "output": "True"
+    },
+    {
+      "input": "word: run\nI'm not ready to run a marathon.\nShe always runs to Italy, because she has a lover there.",
+      "output": "False"
+    },
+    {
+      "input": "word: start\nTo start a business.\nStart a new job.",
+      "output": "False"
+    },
+    {
+      "input": "word: disengage\nI want to disengage myself from his influence.\nDisengage the gears.",
+      "output": "True"
+    },
+    {
+      "input": "word: give\nGive a course.\nThe draft gave me a cold.",
+      "output": "False"
+    },
+    {
+      "input": "word: light\nHe finally saw the light.\nHe stepped into the light.",
+      "output": "False"
+    },
+    {
+      "input": "word: see\nCan you see the bird in that tree?\nI saw him laughing.",
+      "output": "True"
+    },
+    {
+      "input": "word: run\nThe horse will run the Preakness next year.\nI'm not ready to run a marathon.",
+      "output": "True"
+    },
+    {
+      "input": "word: war\nWar was declared in November but actual fighting did not begin until the following spring.\nThe \"war on terror\" is a campaign against terrorist crime.",
+      "output": "False"
+    },
+    {
+      "input": "word: end\nOne end of the box was marked 'This side up'.\nThe ends justify the means.",
+      "output": "False"
+    },
+    {
+      "input": "word: seek\nSeek happiness.\nSeek a position.",
+      "output": "True"
+    },
+    {
+      "input": "word: cost\nThe average cost of a new house is twice as much as t was 20 years ago.\nThe cost in human life was enormous.",
+      "output": "False"
+    },
+    {
+      "input": "word: pay\nShe had to pay the penalty for speaking out rashly.\nYou'll pay for this opinion later.",
+      "output": "True"
+    },
+    {
+      "input": "word: feel\nI feel that he doesn't like me.\nI felt my way cautiously through the dangerous business maneuver.",
+      "output": "False"
+    },
+    {
+      "input": "word: make\nMake a decision.\nMake a move.",
+      "output": "True"
+    },
+    {
+      "input": "word: suit\nThey buried him in his best suit.\nBe sure to keep your nose to the grindstone today; the suits are making a \"surprise\" visit to this department.",
+      "output": "True"
+    },
+    {
+      "input": "word: mixture\nHe drank a mixture of beer and lemonade.\nA gradual mixture of cultures.",
+      "output": "False"
+    },
+    {
+      "input": "word: raise\nRaise a shout.\nChew with your mouth shut -- were you raised in a barn?",
+      "output": "False"
+    },
+    {
+      "input": "word: charge\nHow much do you charge for lunch?\nThis fellow charges $100 for a massage.",
+      "output": "True"
+    },
+    {
+      "input": "word: spell\nThe workers spell every four hours.\nTo spell the helmsman.",
+      "output": "False"
+    },
+    {
+      "input": "word: course\nThe course was less than a mile.\nHe took a course in basket weaving.",
+      "output": "False"
+    },
+    {
+      "input": "word: boy\nThe baby was a boy.\nMost soldiers are only boys in uniform.",
+      "output": "True"
+    },
+    {
+      "input": "word: vaccinate\nWe vaccinate against scarlet fever.\nThe nurse vaccinated the children in the school.",
+      "output": "True"
+    },
+    {
+      "input": "word: press\nThis guy can press 300 pounds.\nShe is pressing her opponent but will eventually lose.",
+      "output": "False"
+    },
+    {
+      "input": "word: bar\nHe was admitted to the bar in New Jersey.\nUnfortunately some writers have used bar for one dyne per square centimeter.",
+      "output": "False"
+    },
+    {
+      "input": "word: difficulty\nThey agreed about the difficulty of the climb.\nFinished the test only with great difficulty.",
+      "output": "False"
+    },
+    {
+      "input": "word: face\nThe face of the city is changing.\nHe washed his face.",
+      "output": "False"
+    },
+    {
+      "input": "word: communicate\nMany deaf people communicate with sign language.\nHe and his sons haven't communicated for years.",
+      "output": "True"
+    },
+    {
+      "input": "word: come\nCome into contact with a terrorist group.\nTheir anger came to a boil.",
+      "output": "True"
+    },
+    {
+      "input": "word: think\nThink thin.\nThink big.",
+      "output": "True"
+    },
+    {
+      "input": "word: connect\nOperator, could you connect me to the Raffles in Singapore?\nThese computers connected well.",
+      "output": "False"
+    },
+    {
+      "input": "word: fight\nDon't fight it!\nHe fought for breath.",
+      "output": "False"
+    },
+    {
+      "input": "word: life\nHe appointed himself emperor for life.\nWhile there's life there's hope.",
+      "output": "False"
+    },
+    {
+      "input": "word: pull\nThe pull of the moon.\nThe pull of the current.",
+      "output": "True"
+    },
+    {
+      "input": "word: begin\nBegin a cigar.\nMy property begins with the three maple trees.",
+      "output": "False"
+    },
+    {
+      "input": "word: hunt\nThe King used to hunt these forests.\nHer uncle is out hunting deer, now that it is open season.",
+      "output": "True"
+    },
+    {
+      "input": "word: carry\nThese bonds carry warrants.\nThis undertaking carries many dangers.",
+      "output": "True"
+    },
+    {
+      "input": "word: gold\nShe has a heart of gold.\nThe child was as good as gold.",
+      "output": "True"
+    },
+    {
+      "input": "word: admit\nTo admit a serious thought into the mind.\nTo admit evidence in the trial of a cause.",
+      "output": "True"
+    },
+    {
+      "input": "word: pull\nPull the oars.\nPull the trigger of the gun.",
+      "output": "False"
+    },
+    {
+      "input": "word: extend\nExtend a hand.\nMy land extends over the hills on the horizon.",
+      "output": "False"
+    },
+    {
+      "input": "word: break\nCan you break a hundred-dollar bill for me?\nThe dam broke.",
+      "output": "False"
+    },
+    {
+      "input": "word: connect\nThe new railroad will connect the northern part of the state to the southern part.\nHerman connected the computers together.",
+      "output": "True"
+    },
+    {
+      "input": "word: border\nA solid border around a table of figures.\nThe border between Canada and USA is the longest in the world.",
+      "output": "False"
+    },
+    {
+      "input": "word: call\nHe placed a phone call to London.\nI received several phone calls today.",
+      "output": "True"
+    },
+    {
+      "input": "word: drink\nNo thanks, I don't drink.\nWe were up drinking all night.",
+      "output": "True"
+    },
+    {
+      "input": "word: impact\nOur choice of concrete will have a tremendous impact on the building's mechanical performance.\nThe book had an important impact on my thinking.",
+      "output": "True"
+    },
+    {
+      "input": "word: authority\nRespect my authority!\nShe spoke with authority.",
+      "output": "False"
+    },
+    {
+      "input": "word: scale\nThere are some who question the scale of our ambitions.\nThe scale of the map.",
+      "output": "True"
+    },
+    {
+      "input": "word: make\nHow much do you make a month in your new job?\nYou have to spend money to make money!",
+      "output": "True"
+    },
+    {
+      "input": "word: rest\nNow that we're all in agreement, we can put that issue to rest.\nThe ocean was finally at rest.",
+      "output": "True"
+    },
+    {
+      "input": "word: stretch\nI was right in the middle of a stretch when the phone rang.\nTo say crossing the street was brave was quite a stretch.",
+      "output": "True"
+    },
+    {
+      "input": "word: operation\nThe cognitive operation of remembering.\nThat rule is no longer in operation.",
+      "output": "False"
+    },
+    {
+      "input": "word: picture\nShe was the picture of despair.\nThe very picture of a modern general.",
+      "output": "True"
+    },
+    {
+      "input": "word: drive\nTo drive sheep out of a field.\nDrive the forest.",
+      "output": "False"
+    },
+    {
+      "input": "word: sense\nCommon sense is not so common.\nHe hasn't got the sense God gave little green apples.",
+      "output": "True"
+    },
+    {
+      "input": "word: work\nI will work hard to improve my grades.\nJohn worked with Paul at finishing the task.",
+      "output": "True"
+    },
+    {
+      "input": "word: root\nThe love of money is the root of all evil.\nCommunism's Russian root.",
+      "output": "True"
+    },
+    {
+      "input": "word: work\nDo you want to work after the age of 60?\nMy wife never worked.",
+      "output": "True"
+    },
+    {
+      "input": "word: strike\nWe will strike a medal in your honour.\nStrike a medal.",
+      "output": "True"
+    },
+    {
+      "input": "word: top\nThe title should be written at the top of the first page.\nHe got a bright red top and string for his birthday.",
+      "output": "False"
+    },
+    {
+      "input": "word: strike\nStrike fire from the flintstone.\nStrike a match.",
+      "output": "True"
+    },
+    {
+      "input": "word: run\nRun a new program on the Mac.\nThey ran twenty blood tests on me and they still don't know what's wrong.",
+      "output": "True"
+    },
+    {
+      "input": "word: know\nI know him under a different name.\nWe know this movie.",
+      "output": "True"
+    },
+    {
+      "input": "word: find\nFind the product of two numbers.\nShe found the time and energy to take care of her aging parents.",
+      "output": "False"
+    },
+    {
+      "input": "word: product\nThat store offers a variety of products.\nThe product of 2 and 3 is 6.",
+      "output": "False"
+    },
+    {
+      "input": "word: block\nBlock a muscle.\nBlock a nerve.",
+      "output": "True"
+    },
+    {
+      "input": "word: shade\nShade the meaning.\nThe hillside was bright green, shading towards gold in the drier areas.",
+      "output": "True"
+    },
+    {
+      "input": "word: breath\nI could hear the breath of the runner behind me.\nHe took a deep breath and dived into the pool.",
+      "output": "True"
+    },
+    {
+      "input": "word: stir\nStir the soil.\nStir emotions.",
+      "output": "False"
+    },
+    {
+      "input": "word: throw\nThe horse threw its rider.\nThrow a glance.",
+      "output": "False"
+    },
+    {
+      "input": "word: construction\nHe had worked in construction all his life.\nI concluded from his awkward constructions that he was a foreigner.",
+      "output": "False"
+    },
+    {
+      "input": "word: product\nThis is a product of lime and nitric acid.\nHis reaction was the product of hunger and fatigue.",
+      "output": "False"
+    },
+    {
+      "input": "word: constriction\nEmotion caused a constriction of his throat.\nHe felt a constriction in her chest.",
+      "output": "True"
+    },
+    {
+      "input": "word: left\nThe political left is not holding enough power.\nJab with your left.",
+      "output": "False"
+    },
+    {
+      "input": "word: persuasion\nI am not of your persuasion.\nIt is his persuasion that abortion should never be condoned.",
+      "output": "True"
+    },
+    {
+      "input": "word: seize\nThe rebels threaten to seize civilian hostages.\nThe terrorists seized the politicians.",
+      "output": "True"
+    },
+    {
+      "input": "word: edge\nHis voice had an edge to it.\nShe sat on the edge of the bed.",
+      "output": "False"
+    },
+    {
+      "input": "word: make\nMake my day.\nMake revolution.",
+      "output": "False"
+    },
+    {
+      "input": "word: par\nPar for this course is 72.\nHe needs to make this shot for par.",
+      "output": "True"
+    },
+    {
+      "input": "word: order\nAn explosion of a low order of magnitude.\nIt was on the order of a mile.",
+      "output": "True"
+    },
+    {
+      "input": "word: tone\nFrom the tone of her behavior I gathered that I had outstayed my welcome.\nThe general tone of articles appearing in the newspapers is that the government should withdraw.",
+      "output": "True"
+    },
+    {
+      "input": "word: run\nI'm not ready to run a marathon.\nLet the dogs run free.",
+      "output": "False"
+    },
+    {
+      "input": "word: mean\nI mean to go to Baddeck this summer.\nI meant to take the car in for a smog check, but it slipped my mind.",
+      "output": "True"
+    },
+    {
+      "input": "word: heart\nThe heart and soul of any democracy is its electorate.\nYou haven't got the heart for baseball.",
+      "output": "False"
+    },
+    {
+      "input": "word: reply\nPlease reply to my letter.\nHe replied that he was not sure.",
+      "output": "True"
+    },
+    {
+      "input": "word: pull\nPull your knees towards your chin.\nPull the string gently.",
+      "output": "True"
+    },
+    {
+      "input": "word: concoction\nShe has no peer in the concoction of mystery stories.\nHis testimony was a concoction.",
+      "output": "True"
+    },
+    {
+      "input": "word: fall\nFall asleep.\nShe fell to pieces after she lost her work.",
+      "output": "True"
+    },
+    {
+      "input": "word: beat\nBeat a path through the forest.\nBeat the rhythm.",
+      "output": "False"
+    },
+    {
+      "input": "word: come\nYour wish will come true.\nThe water came to a boil.",
+      "output": "True"
+    },
+    {
+      "input": "word: make\nWhat make of car is that?\nWhat make of car do you drive?",
+      "output": "True"
+    },
+    {
+      "input": "word: draw\nDraw a weapon.\nDraw a wagon.",
+      "output": "False"
+    },
+    {
+      "input": "word: faith\nHe cherished the faith of a good woman.\nA member of his own faith contradicted him.",
+      "output": "False"
+    },
+    {
+      "input": "word: assume\nThe gods assume human or animal form in these fables.\nShe assumed indifference, even though she was seething with anger.",
+      "output": "False"
+    },
+    {
+      "input": "word: unit\nAn idea is not a unit that can be moved from one brain to another.\nHe was a member of a special police unit.",
+      "output": "False"
+    },
+    {
+      "input": "word: plane\nAny line joining two points on a plane lies wholly on that plane.\nThe cabinetmaker used a plane for the finish work.",
+      "output": "False"
+    },
+    {
+      "input": "word: period\nA time period of 30 years.\nHastened the period of time of his recovery.",
+      "output": "True"
+    },
+    {
+      "input": "word: part\nHe wanted to feel a part of something bigger than himself.\nShe played the part of Desdemona.",
+      "output": "False"
+    },
+    {
+      "input": "word: make\nMake friends.\nMake enemies.",
+      "output": "True"
+    },
+    {
+      "input": "word: drive\nDrive the forest.\nWhat are you driving at?",
+      "output": "False"
+    },
+    {
+      "input": "word: make\nMake advances.\nShe'll make a fine president.",
+      "output": "False"
+    },
+    {
+      "input": "word: strike\nStrike coins.\nA bullet struck him.",
+      "output": "False"
+    },
+    {
+      "input": "word: shell\nShell the legumes.\nShell mussels.",
+      "output": "True"
+    },
+    {
+      "input": "word: hold\nTo hold true.\nHe's held by a contract.",
+      "output": "False"
+    },
+    {
+      "input": "word: level\nTake the elevator and get off at the promenade level.\nWhat level is the office on?",
+      "output": "True"
+    },
+    {
+      "input": "word: business\nShow me where the business was today.\nGovernment and business could not agree.",
+      "output": "False"
+    },
+    {
+      "input": "word: note\nIt ended on a sour note.\nHe detected a note of sarcasm.",
+      "output": "True"
+    },
+    {
+      "input": "word: end\nThe end of the pier.\nThey rode to the end of the line.",
+      "output": "True"
+    },
+    {
+      "input": "word: bed\nSlices of hard-boiled egg on a bed of spinach.\nHe worked in the coal beds.",
+      "output": "False"
+    },
+    {
+      "input": "word: draw\nDraw a conclusion.\nThe doctors drew medical supplies from the hospital's emergency bank.",
+      "output": "False"
+    },
+    {
+      "input": "word: suffer\nI've been suffering your insults for years.\nHe suffered the penalty.",
+      "output": "True"
+    },
+    {
+      "input": "word: cast\nHer features had a delicate cast to them.\nThe delicate cast of his features.",
+      "output": "True"
+    },
+    {
+      "input": "word: business\nWe do business all over the world.\nComputers are now widely used in business.",
+      "output": "True"
+    },
+    {
+      "input": "word: catch\nThe fashion did not catch.\nHe caught the allusion in her glance.",
+      "output": "False"
+    },
+    {
+      "input": "word: catch\nI have some free time tonight so I think I'll catch a movie.\nThe fashion did not catch.",
+      "output": "False"
+    },
+    {
+      "input": "word: fondle\nMothers fondle their babies.\nThey fondled in the back seat of the taxi.",
+      "output": "True"
+    },
+    {
+      "input": "word: inventory\nAn inventory may be necessary to see if anything is missing.\nThey held an inventory every month.",
+      "output": "True"
+    },
+    {
+      "input": "word: see\nI want to see whether she speaks French.\nCould you see about lunch?",
+      "output": "False"
+    },
+    {
+      "input": "word: unit\nAfter the battle the soldier had trouble rejoining his unit.\nThe coach said the offensive unit did a good job.",
+      "output": "True"
+    },
+    {
+      "input": "word: coast\nThe rocky coast of Maine has few beaches.\nThe children lined up for a coast down the snowy slope.",
+      "output": "False"
+    },
+    {
+      "input": "word: shade\nIt is much cooler in the shade.\nClose the shade, please: it's too bright in here.",
+      "output": "True"
+    },
+    {
+      "input": "word: dress\nShe likes to dress when going to the opera.\nDress the plants in the garden.",
+      "output": "False"
+    },
+    {
+      "input": "word: look\nI don't like the look of the new design.\nI don't like the looks of this place.",
+      "output": "True"
+    },
+    {
+      "input": "word: outwardness\nWhat is the origin of the outwardness of our sensations of sound, smell, or taste.\nAn abstract conception with feelings of reality and spatial outwardness attached to it.",
+      "output": "True"
+    },
+    {
+      "input": "word: fall\nTo fall a tree.\nNight fell.",
+      "output": "True"
+    },
+    {
+      "input": "word: seat\nThe seat of a saddle.\nThere were not enough seats for all the guests.",
+      "output": "True"
+    },
+    {
+      "input": "word: roll\nRoll out the paper.\nThe drawer rolled open.",
+      "output": "False"
+    },
+    {
+      "input": "word: strike\nStrike coins.\nThe workers struck for a week before the new contract went through.",
+      "output": "False"
+    },
+    {
+      "input": "word: procession\nA procession of mourners.\nProcessions were forbidden.",
+      "output": "True"
+    },
+    {
+      "input": "word: umbrella\nThe Democratic Party is an umbrella for many liberal groups.\nUnder the umbrella of capitalism.",
+      "output": "True"
+    },
+    {
+      "input": "word: carry\nYou must carry your camping gear.\nThese pipes carry waste water into the river.",
+      "output": "True"
+    },
+    {
+      "input": "word: leak\nHe had to clean up the leak.\nA leak in a boat.",
+      "output": "True"
+    },
+    {
+      "input": "word: match\nHis interests didn't match her interests.\nLet them match their best athletes against ours.",
+      "output": "False"
+    },
+    {
+      "input": "word: control\nThe control condition was inappropriate for the conclusions he wished to draw.\nI turned the controls over to her.",
+      "output": "False"
+    },
+    {
+      "input": "word: operation\nA large-scale farming operation.\nIt can perform millions of operations per second.",
+      "output": "False"
+    },
+    {
+      "input": "word: end\nWe have given it at the end of the section since it involves the calculus.\nThe so-called glorious experiment came to an inglorious end.",
+      "output": "False"
+    },
+    {
+      "input": "word: break\nIf the new teacher won't break, we'll add some stress.\nThe clouds broke after the heavy downpour.",
+      "output": "False"
+    },
+    {
+      "input": "word: fire\nPut the kettle on the fire.\nBarbecue over an open fire.",
+      "output": "True"
+    },
+    {
+      "input": "word: blight\nToo much rain may blight the garden with mold.\nThis vine never blights.",
+      "output": "True"
+    },
+    {
+      "input": "word: mouth\nNew York is at the mouth of the Hudson.\nThe jar had a wide mouth.",
+      "output": "False"
+    },
+    {
+      "input": "word: scale\nThe scale of the model.\nThere are some who question the scale of our ambitions.",
+      "output": "True"
+    },
+    {
+      "input": "word: component\nA component or constituent element of a system.\nThe smaller component is hard to reach.",
+      "output": "False"
+    },
+    {
+      "input": "word: do\nAll you ever do is surf the Internet.\nA 'B' grade doesn't suffice to get me into medical school.",
+      "output": "False"
+    },
+    {
+      "input": "word: save\nThis will save money.\nI'll save you the trouble.",
+      "output": "True"
+    },
+    {
+      "input": "word: build\nBuild up confidence.\nThe contractor builds houses for $100.",
+      "output": "False"
+    },
+    {
+      "input": "word: window\nWindow of opportunity.\nThe expanded window will give us time to catch the thieves.",
+      "output": "True"
+    },
+    {
+      "input": "word: pressurize\nPressurize a space suit.\nThe airplane cabin is pressurized.",
+      "output": "True"
+    },
+    {
+      "input": "word: disposition\nHe has a happy disposition.\nI have little disposition now to do as you say.",
+      "output": "False"
+    },
+    {
+      "input": "word: reaction\nWhen I last tried to eat strawberries I had a terrible allergic reaction.\nA bad reaction to the medicine.",
+      "output": "True"
+    },
+    {
+      "input": "word: camp\nThe houseguests had to camp in the living room.\nWe camped there.",
+      "output": "True"
+    },
+    {
+      "input": "word: disposition\nA swelling with a disposition to rupture.\nSalt has a disposition to dissolve in water.",
+      "output": "False"
+    },
+    {
+      "input": "word: roll\nRoll your hair around your finger.\nThe President's convoy rolled past the crowds.",
+      "output": "False"
+    },
+    {
+      "input": "word: pull\nPull the string gently.\nPull the handle towards you.",
+      "output": "True"
+    },
+    {
+      "input": "word: answer\nA few words would answer.\nShe answered the door.",
+      "output": "False"
+    },
+    {
+      "input": "word: rack\nRack one's brains.\nRack a camera.",
+      "output": "False"
+    },
+    {
+      "input": "word: be\nI may be an hour.\nIt has been three years since my grandmother died. (similar to My grandmother died three years ago, but emphasizes the intervening period).",
+      "output": "False"
+    },
+    {
+      "input": "word: position\nStop running all over the field and play your position!\nChief of Staff is the second highest position in the army.",
+      "output": "False"
+    },
+    {
+      "input": "word: pull\nYou're going to have to pull harder to get that cork out of the bottle.\nThe athlete pulled a tendon in the competition.",
+      "output": "False"
+    },
+    {
+      "input": "word: rule\nThe rule of St. Dominic.\nHe determined the upper bound with Descartes' rule of signs.",
+      "output": "False"
+    },
+    {
+      "input": "word: trade\nThey are accused of conspiring to constrain trade.\nVenice was an important center of trade with the East.",
+      "output": "True"
+    },
+    {
+      "input": "word: snap\nTo snap a fastener.\nThe lock snapped shut.",
+      "output": "False"
+    },
+    {
+      "input": "word: accept\nI can not accept your invitation.\nWe accept the idea of universal health care.",
+      "output": "False"
+    },
+    {
+      "input": "word: cut\nCut a check.\nCut the rope.",
+      "output": "False"
+    },
+    {
+      "input": "word: scratch\nScratch that remark.\nDon't scratch your insect bites!",
+      "output": "False"
+    },
+    {
+      "input": "word: apply\nI apply this rule to get good results.\nApply a magnetic field here.",
+      "output": "True"
+    },
+    {
+      "input": "word: sign\nThe hunters found deer sign at the end of the trail.\nTheir angry expressions were a clear sign they didn't want to talk.",
+      "output": "True"
+    },
+    {
+      "input": "word: back\nBack into the driveway.\nThe wind backed.",
+      "output": "False"
+    },
+    {
+      "input": "word: drive\nDrive the game.\nShe finally drove him to change jobs.",
+      "output": "False"
+    },
+    {
+      "input": "word: catch\nI would love to have dinner but I have to catch a plane.\nCatch the ball!",
+      "output": "False"
+    },
+    {
+      "input": "word: rain\nWe've been having a lot of rain lately.\nThe rains came late that year.",
+      "output": "True"
+    },
+    {
+      "input": "word: work\nThis method doesn't work.\nHow does your idea work in practice?",
+      "output": "True"
+    },
+    {
+      "input": "word: air\nOpen a window and let in some air.\nAir pollution.",
+      "output": "True"
+    },
+    {
+      "input": "word: set\nSet the table.\nSet the tray down.",
+      "output": "False"
+    },
+    {
+      "input": "word: hegemony\nTo say they have priority is not to say they have complete hegemony.\nThe hegemony of a single member state is not incompatible with a genuine confederation.",
+      "output": "True"
+    },
+    {
+      "input": "word: master\nA master of the violin.\nOne of the old masters.",
+      "output": "True"
+    },
+    {
+      "input": "word: flight\nI took the noon flight to Chicago.\nWhere is the departure gate for flight 747? / Go straight down and to the right.",
+      "output": "True"
+    },
+    {
+      "input": "word: shame\nThe teenager couldn't bear the shame of introducing his parents.\nOne mistake brought shame to all his family.",
+      "output": "True"
+    },
+    {
+      "input": "word: snap\nSnap your fingers.\nBullets snapped past us.",
+      "output": "False"
+    },
+    {
+      "input": "word: shade\nAfter several trials he mixed the shade of pink that she wanted.\nI've painted my room in five lovely shades of pink and chartreuse.",
+      "output": "True"
+    },
+    {
+      "input": "word: stick\nTo stick an apple on a fork.\nHe stuck the cloth with the needle.",
+      "output": "True"
+    },
+    {
+      "input": "word: fall\nFall by the wayside.\nTo fall a tree.",
+      "output": "False"
+    },
+    {
+      "input": "word: run\nDon't run that software unless you have permission.\nRun rogue.",
+      "output": "False"
+    },
+    {
+      "input": "word: licking\nOur football team took a licking last night.\nThey suffered a convincing licking.",
+      "output": "True"
+    },
+    {
+      "input": "word: crack\nCrack a joke.\nThe performance was fine until he cracked that dead baby joke.",
+      "output": "True"
+    },
+    {
+      "input": "word: part\nShe played the part of Desdemona.\nWe all have a part to play.",
+      "output": "True"
+    },
+    {
+      "input": "word: heart\nYou haven't got the heart for baseball.\nHearts were trumps.",
+      "output": "False"
+    },
+    {
+      "input": "word: press\nTo press a crowd back.\nThis guy can press 300 pounds.",
+      "output": "False"
+    },
+    {
+      "input": "word: damage\nThe storm did a lot of damage to the area.\nWhat's the damage? he asked the waiter.",
+      "output": "False"
+    },
+    {
+      "input": "word: be\nI shall be writing to you soon.\nThe sky is a deep blue today.",
+      "output": "True"
+    },
+    {
+      "input": "word: base\nThe base of the lamp.\nThe base of the skull.",
+      "output": "False"
+    },
+    {
+      "input": "word: give\nGive priority to.\nThe French doors give onto a terrace.",
+      "output": "False"
+    },
+    {
+      "input": "word: change\nThe change was intended to increase sales.\nThis storm is certainly a change for the worse.",
+      "output": "True"
+    },
+    {
+      "input": "word: company\nA hook-and-ladder company.\nIt took six companies to put out the fire.",
+      "output": "True"
+    },
+    {
+      "input": "word: winnow\nWinnow chaff.\nWinnow the finalists from the long list of applicants.",
+      "output": "False"
+    },
+    {
+      "input": "word: raise\nTo raise somebody to office.\nChew with your mouth shut -- were you raised in a barn?",
+      "output": "True"
+    },
+    {
+      "input": "word: block\nBlock the wheels of a car.\nBlock his election.",
+      "output": "False"
+    },
+    {
+      "input": "word: land\nIt can be tricky to land a helicopter.\nUse the net to land the fish.",
+      "output": "True"
+    },
+    {
+      "input": "word: floor\nThe floor of the cave.\nThe pit floor showed where a ring of post holes had been.",
+      "output": "True"
+    },
+    {
+      "input": "word: cut\nCut trenches.\nCut a hole.",
+      "output": "True"
+    },
+    {
+      "input": "word: degree\nShe has two bachelor's degrees and is studying towards a master's degree.\n90 degrees Fahrenheit is equivalent to 32.2 degrees Celsius.",
+      "output": "False"
+    },
+    {
+      "input": "word: draw\nDraw the shades.\nThe ship drew near the shore.",
+      "output": "False"
+    },
+    {
+      "input": "word: face\nDew dripped from the face of the leaf.\nShe wanted to wipe him off the face of the earth.",
+      "output": "True"
+    },
+    {
+      "input": "word: addition\nThe addition of a leap day every four years.\nThe addition of cinnamon improved the flavor.",
+      "output": "False"
+    },
+    {
+      "input": "word: day\nHe deserves his day in court.\nIn the days of sailing ships.",
+      "output": "False"
+    },
+    {
+      "input": "word: shag\nThe dog's woolly shag.\nHe bought a shag rug.",
+      "output": "False"
+    },
+    {
+      "input": "word: home\nHe grew up in a good Christian home.\nThere's no place like home.",
+      "output": "True"
+    },
+    {
+      "input": "word: take\nWe take all major credit cards.\nWe took a pay cut.",
+      "output": "True"
+    },
+    {
+      "input": "word: trim\nThey traditionally trim the tree on Christmas Eve.\nThe airplane trimmed.",
+      "output": "False"
+    },
+    {
+      "input": "word: state\nHis state of health.\nIn a weak financial state.",
+      "output": "True"
+    },
+    {
+      "input": "word: classify\nShould we classify \"make up\" as an idiom or as a phrasal verb?\nHow would you classify these pottery shards -- are they prehistoric?",
+      "output": "True"
+    },
+    {
+      "input": "word: score\nSettling a score.\nThe score was 7 to 0.",
+      "output": "False"
+    },
+    {
+      "input": "word: carry\nI carry her image in my mind's eye.\nThe senator carried his home state.",
+      "output": "False"
+    },
+    {
+      "input": "word: coordinate\nCoordinate his actions with that of his colleagues.\nCoordinate the painters, masons, and plumbers.",
+      "output": "True"
+    },
+    {
+      "input": "word: feel\nYou make me feel naked.\nShe felt small and insignificant.",
+      "output": "True"
+    },
+    {
+      "input": "word: grain\nA grain of salt.\nA grain of sand.",
+      "output": "True"
+    },
+    {
+      "input": "word: arouse\nTo arouse anger.\nArouse pity.",
+      "output": "True"
+    },
+    {
+      "input": "word: see\nI want to see results.\nYou'll see a lot of cheating in this school.",
+      "output": "True"
+    },
+    {
+      "input": "word: run\nRun a new program on the Mac.\nMy computer is too old to run the new OS.",
+      "output": "True"
+    },
+    {
+      "input": "word: sell\nThe French try to sell us their image as great lovers.\nThe brothers sell shoes.",
+      "output": "False"
+    },
+    {
+      "input": "word: spread\nSpread information.\nThe missionaries quickly spread their new message across the country.",
+      "output": "True"
+    },
+    {
+      "input": "word: dress\nDress the patient.\nHe was dressed in the latest fashions.",
+      "output": "True"
+    },
+    {
+      "input": "word: refine\nRefine oil.\nRefine paper stock.",
+      "output": "True"
+    },
+    {
+      "input": "word: home\nThe teacher asked how many people made up his home.\nDeliver the package to my home.",
+      "output": "False"
+    },
+    {
+      "input": "word: treat\nI like to treat myself to a day at a spa when I am depressed.\nTreat the infection with antibiotics.",
+      "output": "False"
+    },
+    {
+      "input": "word: describe\nThe feeling is difficult to describe, but not unpleasant.\nHe described what we should do.",
+      "output": "True"
+    },
+    {
+      "input": "word: fall\nFall by the wayside.\nThe cities fell to the enemy.",
+      "output": "False"
+    },
+    {
+      "input": "word: converge\nThe lines converge at this point.\nThe crowd converged on the movie star.",
+      "output": "False"
+    },
+    {
+      "input": "word: point\nGet to the point.\nAt that point I had to leave.",
+      "output": "False"
+    },
+    {
+      "input": "word: piece\nHe sacrificed a piece to get a strategic advantage.\nHe wrote an interesting piece on Iran.",
+      "output": "False"
+    },
+    {
+      "input": "word: language\nThe English language.\nHe recorded the spoken language of the streets.",
+      "output": "True"
+    },
+    {
+      "input": "word: loss\nIt was written off as a loss.\nEveryone expected him to win so his loss was a shock.",
+      "output": "False"
+    },
+    {
+      "input": "word: view\nView a show on television.\nView an exhibition.",
+      "output": "True"
+    },
+    {
+      "input": "word: life\nHe could no longer cope with the complexities of life.\nHe lived a long and happy life.",
+      "output": "False"
+    },
+    {
+      "input": "word: hit\nWe hit Detroit by noon.\nJones hit for the pitcher.",
+      "output": "True"
+    },
+    {
+      "input": "word: element\nWater is the element of fishes.\nIn your element.",
+      "output": "False"
+    },
+    {
+      "input": "word: cup\nHe wore a jock strap with a metal cup.\nBees filled the waxen cups with honey.",
+      "output": "True"
+    },
+    {
+      "input": "word: life\nThe life of this milk carton may be thousands of years in this landfill.\nGet a life.",
+      "output": "False"
+    },
+    {
+      "input": "word: war\nThe \"war on drugs\" is a campaign against the use of narcotic drugs.\nThe war on poverty.",
+      "output": "True"
+    },
+    {
+      "input": "word: give\nGive the orders.\nThe French doors give onto a terrace.",
+      "output": "False"
+    },
+    {
+      "input": "word: art\nArt does not need to be innovative to be good.\nIt's quite an art.",
+      "output": "False"
+    },
+    {
+      "input": "word: smear\nSmear the wall with paint.\nThe opposition party attempted to smear the candidate by spreading incorrect and unverifiable rumors about their personal behavior.",
+      "output": "False"
+    },
+    {
+      "input": "word: know\nDoes your husband know how to cook?\nShe knows how to knit.",
+      "output": "True"
+    },
+    {
+      "input": "word: keep\nKeep food for a week in the pantry.\nI keep my specimens under glass to protect them.",
+      "output": "False"
+    },
+    {
+      "input": "word: now\nThere is no better time than now.\nNow is the right time.",
+      "output": "True"
+    },
+    {
+      "input": "word: turn\nThe hillside behind our house isn't generally much to look at, but once all the trees turn it's gorgeous.\nIn Vermont, the leaves turn early.",
+      "output": "True"
+    },
+    {
+      "input": "word: shrinkage\nThe material lost 2 inches per yard in shrinkage.\nShrinkage is the retail trade's euphemism for shoplifting.",
+      "output": "False"
+    },
+    {
+      "input": "word: performance\nThey admired his performance under stress.\nWhen Roger Maris powered four home runs in one game his performance merits awe.",
+      "output": "True"
+    },
+    {
+      "input": "word: toy\nToy with an idea.\nFigo is toying with the English defence.",
+      "output": "True"
+    },
+    {
+      "input": "word: head\nA reduction in the assessment per head of sheep.\nHe was at the head of the column.",
+      "output": "False"
+    },
+    {
+      "input": "word: follow\nThese people still follow the laws of their ancient religion.\nFollow the road.",
+      "output": "False"
+    },
+    {
+      "input": "word: contact\nThey claimed that they had been in contact with extraterrestrial beings.\nThey forget to solder the contacts.",
+      "output": "False"
+    },
+    {
+      "input": "word: channel\nThe ship went aground in the channel.\nThe English Channel lies between France and England.",
+      "output": "True"
+    },
+    {
+      "input": "word: have\nI don't have any money left.\nWhat do we have here?",
+      "output": "False"
+    },
+    {
+      "input": "word: make\nYou have to spend money to make money!\nHe made twenty bucks playing poker last night.",
+      "output": "True"
+    },
+    {
+      "input": "word: call\nAfter two raises there was a call.\nThe salesman's call on a customer.",
+      "output": "False"
+    },
+    {
+      "input": "word: attendance\nA student's attendance is an important factor in her grade.\nThe class sat down so that the teacher could take attendance.",
+      "output": "False"
+    },
+    {
+      "input": "word: streak\nI was on a winning streak until the fourth game, where I was dealt terrible cards.\nHad a streak of bad luck.",
+      "output": "True"
+    },
+    {
+      "input": "word: know\nI know him under a different name.\nThis flower is known as a Peruvian Lily.",
+      "output": "True"
+    },
+    {
+      "input": "word: wall\nThe wall followed the road.\nStomach walls.",
+      "output": "False"
+    },
+    {
+      "input": "word: trade\nAs they say in the trade.\nThey are accused of conspiring to constrain trade.",
+      "output": "False"
+    },
+    {
+      "input": "word: cast\nCast a warm light.\nCast a vote.",
+      "output": "False"
+    },
+    {
+      "input": "word: divinity\nAncient Egyptians believed in the divinity of the Pharaohs.\nHarvard Divinity School has been teaching theology since 1636.",
+      "output": "False"
+    },
+    {
+      "input": "word: hold\nHold in place.\nHold your breath.",
+      "output": "False"
+    },
+    {
+      "input": "word: key\nThe key to development is economic integration.\nThey were carrying two keys of heroin.",
+      "output": "False"
+    },
+    {
+      "input": "word: confidence\nAfter that failure he lost his confidence.\nEveryone trusted him with their confidences.",
+      "output": "False"
+    },
+    {
+      "input": "word: polish\nPolish your social manners.\nHe polished up the chrome until it gleamed.",
+      "output": "False"
+    },
+    {
+      "input": "word: field\nOil field.\nHe longed for the fields of his youth.",
+      "output": "True"
+    },
+    {
+      "input": "word: order\nLaw and order.\nThe house is in order.",
+      "output": "True"
+    },
+    {
+      "input": "word: wear\nWear one's hair in a certain way.\nHe always wears a smile.",
+      "output": "False"
+    },
+    {
+      "input": "word: behave\nHis mother threatened to spank him if he didn't behave.\nThe children must learn to behave.",
+      "output": "False"
+    },
+    {
+      "input": "word: school\nStay after school.\nHe didn't miss a single day of school.",
+      "output": "True"
+    },
+    {
+      "input": "word: carry\nCarry the suitcases to the car.\nThese pipes carry waste water into the river.",
+      "output": "True"
+    },
+    {
+      "input": "word: cuddle\nI'm cold; can you roll over here and cuddle me, honey?\nI cuddled the baby.",
+      "output": "True"
+    },
+    {
+      "input": "word: work\nThis method doesn't work.\nThe medicine works only if you take it with a lot of water.",
+      "output": "True"
+    },
+    {
+      "input": "word: hold\nThe general ordered the colonel to hold his position at all costs.\nHold the horse.",
+      "output": "True"
+    },
+    {
+      "input": "word: swing\nThe party went with a swing.\nHe took a wild swing at my head.",
+      "output": "False"
+    },
+    {
+      "input": "word: score\nSettling a score.\nThe player with the highest score is the winner.",
+      "output": "False"
+    },
+    {
+      "input": "word: cover\nIs this enough to cover the check?\nThis paint covers well.",
+      "output": "False"
+    },
+    {
+      "input": "word: footage\nThey had stock footage of lightning, tornados, and hurricanes.\nHe edited the news footage.",
+      "output": "True"
+    },
+    {
+      "input": "word: come\nNothing good will come of this.\nCome down here!",
+      "output": "False"
+    },
+    {
+      "input": "word: be\nI may be an hour.\nWhen will the meeting be?",
+      "output": "False"
+    },
+    {
+      "input": "word: year\nThis Chinese year is the year of the Rooster.\nI was born in the year 1950.",
+      "output": "True"
+    },
+    {
+      "input": "word: strike\nStrike a medal.\nThe teacher struck the child.",
+      "output": "False"
+    },
+    {
+      "input": "word: scale\nThe scale of the map.\nThe scale of the model.",
+      "output": "True"
+    },
+    {
+      "input": "word: helm\nThe helm of the Commonwealth.\nThe President is at the helm of the Ship of State.",
+      "output": "True"
+    }
+  ]
+}

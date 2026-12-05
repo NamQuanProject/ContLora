@@ -1,0 +1,327 @@
+{
+  "Definition": [],
+  "Positive Examples": [],
+  "Negative Examples": [],
+  "Instances": [
+    {
+      "input": "Which sentence is the cause of \"The coach gave his player a high five.\"? Choose one between A and B.\nA: The player got a penalty.\nB: The player scored a point.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the cause of \"I moved to a new city.\"? Choose one between A and B.\nA: I found a better-paying job.\nB: My son was born.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the cause of \"The man removed his coat.\"? Choose one between A and B.\nA: He entered the house.\nB: He loosened his tie.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the effect of \"The man read the cartoon in the newspaper.\"? Choose one between A and B.\nA: He sipped coffee.\nB: He chuckled.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the effect of \"My grandmother passed away.\"? Choose one between A and B.\nA: My family held a funeral.\nB: My family held a reunion.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the effect of \"The woman felt lonely.\"? Choose one between A and B.\nA: She renovated her kitchen.\nB: She adopted a cat.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the effect of \"The documents contained important information.\"? Choose one between A and B.\nA: I paper clipped them together.\nB: I kept them in a secure place.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the cause of \"The pharmaceutical company recalled the drug.\"? Choose one between A and B.\nA: Users reported dangerous side effects.\nB: Users got refills on their prescriptions.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the cause of \"The woman repaired her faucet.\"? Choose one between A and B.\nA: The faucet was leaky.\nB: The faucet was turned off.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the effect of \"The ocean tide was dangerous.\"? Choose one between A and B.\nA: The swimmers put on more sunscreen.\nB: The swimmers returned towards the shore.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the cause of \"The host of the trivia show called on the contestant for an answer.\"? Choose one between A and B.\nA: The contestant was in the lead.\nB: The contestant rang the buzzer.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the effect of \"I flipped the light switch up and down.\"? Choose one between A and B.\nA: The light faded.\nB: The light flickered.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the effect of \"The mother needed help looking after her children.\"? Choose one between A and B.\nA: She sent the children to daycare.\nB: She gave up custody of the children.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the cause of \"I got distracted from my conversation with the woman.\"? Choose one between A and B.\nA: Everyone in the room was talking.\nB: The woman was telling a funny story.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the effect of \"The bully stuck his foot out in front of his classmate.\"? Choose one between A and B.\nA: The bully picked up his classmate.\nB: The bully's classmate tripped.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the cause of \"I put shoes on.\"? Choose one between A and B.\nA: The floor contained broken glass.\nB: The paint on the walls was wet.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the effect of \"I rubbed sandpaper on the wood.\"? Choose one between A and B.\nA: The wood became smooth.\nB: The wood became sticky.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the cause of \"The soldiers were concealed in the brush.\"? Choose one between A and B.\nA: They were armed with rifles.\nB: They wore camouflage uniforms.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the cause of \"The woman took her family on vacation.\"? Choose one between A and B.\nA: Her husband got laid off.\nB: She received a salary bonus.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the effect of \"I saw a woman getting robbed on the street.\"? Choose one between A and B.\nA: I called 911.\nB: I hailed a cab.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the cause of \"The trip took a long time.\"? Choose one between A and B.\nA:  The driver talked the whole way.\nB: The driver made a wrong turn.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the effect of \"The girl performed in a dance recital.\"? Choose one between A and B.\nA: Her parents showed her how to dance.\nB: Her parents came to watch the recital.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the effect of \"The administrator cleared her throat.\"? Choose one between A and B.\nA: The meeting was postponed.\nB: The meeting commenced.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the cause of \"The celebrity wore sunglasses.\"? Choose one between A and B.\nA: She wanted to thank her fans.\nB: She wanted to avoid recognition.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the cause of \"The smoke alarm went off.\"? Choose one between A and B.\nA: I lit a candle.\nB: I burnt my dinner.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the effect of \"A man cut in front of me in the long line.\"? Choose one between A and B.\nA: I confronted him.\nB: I smiled at him.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the cause of \"The man grieved.\"? Choose one between A and B.\nA: His wife criticized him.\nB: His mother passed away.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the effect of \"The man was lost.\"? Choose one between A and B.\nA: He asked for directions.\nB: He drew a map.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the cause of \"Air leaked out of the beach ball.\"? Choose one between A and B.\nA: It was inflated.\nB: There was a hole in it.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the cause of \"The girl shared her lunch with her friend.\"? Choose one between A and B.\nA: Her friend forgot to bring his lunch.\nB: Her friend sat next to her at lunch.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the effect of \"The skunk sprayed the dog.\"? Choose one between A and B.\nA: The dog emitted a foul smell.\nB: The skunk roamed the woods.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the cause of \"My feet were blistered.\"? Choose one between A and B.\nA: I went hiking.\nB: I went swimming.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the cause of \"The customer filed a complaint with the store manager.\"? Choose one between A and B.\nA: The sales associate undercharged the customer.\nB: The sales associate acted rude to the customer.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the cause of \"The student received detention.\"? Choose one between A and B.\nA: He talked back to the teacher.\nB: The teacher graded his homework.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the effect of \"The woman and her boyfriend got into a fight.\"? Choose one between A and B.\nA: They stopped seeing each other.\nB: They planned a vacation together.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the cause of \"The rider fell to the ground.\"? Choose one between A and B.\nA: The bull bucked the rider.\nB: The bull chased the rider.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the effect of \"The girl wanted to make her mother happy.\"? Choose one between A and B.\nA: The girl ate the cookies her mother baked.\nB: The girl picked a flower for her mother.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the effect of \"The boy wanted to be muscular.\"? Choose one between A and B.\nA: He lifted weights.\nB: He played computer games.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the effect of \"The boy found the television show boring.\"? Choose one between A and B.\nA: He recorded it.\nB: He shut it off.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the cause of \"The screen on the laptop went black.\"? Choose one between A and B.\nA: The laptop's warranty expired.\nB: The laptop's battery died.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the cause of \"The child caught a life-threatening illness.\"? Choose one between A and B.\nA: She didn't get vaccinated.\nB: She was adopted.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the cause of \"The girl politely declined the hamburger.\"? Choose one between A and B.\nA: She was a vegetarian.\nB: She liked fast food.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the cause of \"The police handcuffed the suspect.\"? Choose one between A and B.\nA: The police called for backup.\nB: The suspect resisted arrest.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the effect of \"The police aimed their weapons at the fugitive.\"? Choose one between A and B.\nA: The fugitive fell to the ground.\nB: The fugitive dropped his gun.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the cause of \"The family postponed the barbeque.\"? Choose one between A and B.\nA: The forecast called for storms.\nB: It was a holiday weekend.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the effect of \"The parents recognized their daughter's creativity.\"? Choose one between A and B.\nA: They taught her how to ride a bike.\nB: They encouraged her to become an artist.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the cause of \"I dabbed the floor with a paper towel.\"? Choose one between A and B.\nA: I spilled juice on the floor.\nB: The floor was permanently stained.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the cause of \"The cat purred.\"? Choose one between A and B.\nA: It scratched me.\nB: I petted it.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the effect of \"The patient was dehydrated.\"? Choose one between A and B.\nA: The nurse tested his reflexes.\nB: The nurse gave him an IV.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the cause of \"The girl made a wish.\"? Choose one between A and B.\nA: She saw a black cat.\nB: She saw a shooting star.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the effect of \"The baby was wailing in his crib.\"? Choose one between A and B.\nA: The mother picked up the baby.\nB: The baby crawled to the mother.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the cause of \"The tenants were evicted from the apartment.\"? Choose one between A and B.\nA: They neglected to pay their rent.\nB: They got along with their landlord.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the effect of \"The man dropped food on the floor.\"? Choose one between A and B.\nA: His dog jumped up on him.\nB: His dog ran over to eat the food.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the cause of \"The boy's mouth stung.\"? Choose one between A and B.\nA: He ate a pepper.\nB: He blew out the candle.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the effect of \"The bodybuilder lifted weights.\"? Choose one between A and B.\nA: The gym closed.\nB: Her muscles became fatigued.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the cause of \"The window was opaque.\"? Choose one between A and B.\nA: The glass was stained.\nB: The blinds were open.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the cause of \"The photo albums collected dust in the attic.\"? Choose one between A and B.\nA: They remained untouched for years.\nB: The family reminisced over the photos.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the effect of \"The boy pushed his sister.\"? Choose one between A and B.\nA: His sister tattled on him.\nB: They played hide and seek.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the effect of \"The man's eye became infected.\"? Choose one between A and B.\nA: He went blind.\nB: He put on glasses.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the effect of \"I applied pressure to the cut on my arm.\"? Choose one between A and B.\nA: It healed.\nB: It stopped bleeding.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the effect of \"I put ice cubes in the hot soup.\"? Choose one between A and B.\nA: The soup cooled down.\nB: The soup became thick.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the cause of \"The stain came out of the shirt.\"? Choose one between A and B.\nA: I patched the shirt.\nB: I bleached the shirt.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the effect of \"The print on the brochure was tiny.\"? Choose one between A and B.\nA: The man put his glasses on.\nB: The man retrieved a pen from his pocket.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the cause of \"The woman covered her ears.\"? Choose one between A and B.\nA: The fire alarm blared.\nB: The woman smelled smoke.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the effect of \"The woman upgraded her computer hardware.\"? Choose one between A and B.\nA: She deleted old files on the computer.\nB: She installed new software on the computer.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the effect of \"A burglar broke into the house.\"? Choose one between A and B.\nA: The homeowners were asleep.\nB: The security alarm went off.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the effect of \"I was confused by the professor's lecture.\"? Choose one between A and B.\nA: I paid attention to the professor.\nB: I asked the professor questions.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the cause of \"The boy's hands were shaking.\"? Choose one between A and B.\nA: He planned to ask the girl out.\nB: His palms were cold and sweaty.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the effect of \"The surfer caught the wave.\"? Choose one between A and B.\nA: The wave carried her to the shore.\nB: She paddled her board into the ocean.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the effect of \"The boy painted a picture for his mother.\"? Choose one between A and B.\nA: His mother hung the picture on the wall.\nB: His mother sold the picture to a gallery.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the cause of \"The guests of the party hid behind the couch.\"? Choose one between A and B.\nA: It was a surprise party.\nB: It was a birthday party.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the effect of \"The woman felt ashamed of scar on her face.\"? Choose one between A and B.\nA: She explained the scar to strangers.\nB: She hid the scar with makeup.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the effect of \"The woman betrayed her friend.\"? Choose one between A and B.\nA: Her friend sent her a greeting card.\nB: Her friend cut off contact with her.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the cause of \"The woman was wrongly convicted for the crime.\"? Choose one between A and B.\nA: The jury was fair.\nB: She was framed.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the cause of \"The woman got away with the crime.\"? Choose one between A and B.\nA: Her accomplice was apprehended.\nB: She destroyed the evidence.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the cause of \"The hospital sent the patient home.\"? Choose one between A and B.\nA: The patient's symptoms cleared up.\nB: The patient's family visited him.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the cause of \"The dust came off the desk.\"? Choose one between A and B.\nA: I wiped the desk with a cloth.\nB: I removed the books from the desk.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the cause of \"The police eliminated the woman from the list of suspects.\"? Choose one between A and B.\nA: The police interrogated her.\nB: Her alibi checked out.",
+      "output": "B"
+    },
+    {
+      "input": "Which sentence is the cause of \"The retail shop shut down.\"? Choose one between A and B.\nA: Its sales were lagging.\nB: It renewed its lease.",
+      "output": "A"
+    },
+    {
+      "input": "Which sentence is the cause of \"The boy tuned the radio.\"? Choose one between A and B.\nA: The station was playing rock music.\nB: The station was coming in with static.",
+      "output": "B"
+    }
+  ]
+}
